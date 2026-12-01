@@ -128,6 +128,8 @@ Three Harness posters：1）智能体Harness和具身机器人的碰撞； 2）�
 
 [Paper · engrXiv](https://engrxiv.org/preprint/view/8297)
 
+知乎：["物理智能的具身智能体驾驭综述"](https://zhuanlan.zhihu.com/p/2111065158470652315)
+
 ### 3.5 · A review paper "Recursive Self Improvement for Embodied Agents—A Survey of Foundations Mechanisms Harnesses and Evaluation":
 
 [Paper · Preprints.org](https://www.preprints.org/manuscript/202610.2080)
