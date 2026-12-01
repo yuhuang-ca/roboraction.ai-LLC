@@ -131,7 +131,7 @@ The autonomous driving investigations also examined end-to-end approaches, world
 
 <a id="deliverable-8"></a>
 
-### 8. Levels of AI Agents: From Rules to Large Language Models, arXiv 2405.06643, 2024
+### 8. “Levels of AI Agents: From Rules to Large Language Models”, arXiv 2405.06643, 2024
 
 [Paper · arXiv](https://arxiv.org/abs/2405.06643)
 
