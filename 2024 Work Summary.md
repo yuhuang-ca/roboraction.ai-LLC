@@ -210,7 +210,8 @@ The autonomous driving investigations also examined end-to-end approaches, world
 
 ### 15. CoRL’24 会议简记，Munich，Germany
 
-- [知乎文章](https://zhuanlan.zhihu.com/p/7649884788)[备份：CoRL’24 会议简记.docx](2024doc/CoRL%E2%80%9924%20%E4%BC%9A%E8%AE%AE%E7%AE%80%E8%AE%B0.docx)
+- [知乎文章](https://zhuanlan.zhihu.com/p/7649884788)
+- [备份：CoRL’24 会议简记.docx](2024doc/CoRL%E2%80%9924%20%E4%BC%9A%E8%AE%AE%E7%AE%80%E8%AE%B0.docx)
 
 
 
