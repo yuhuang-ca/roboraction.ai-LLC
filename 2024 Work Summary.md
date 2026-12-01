@@ -176,6 +176,12 @@ The autonomous driving investigations also examined end-to-end approaches, world
 
 ### 12. Data Issue in Embodied AI” (speech on GOSIM’24, Beijing)
 
+- “GOSIM_China_2024_EmbodiedAI-VLA-YH” (English version) — [PDF](2024doc/GOSIM_China_2024_EmbodiedAI-VLA-YH.pdf)
+
+- “GOSIM_China_2024_EmbodiedAI-VLA-YuHuang” (Chinese version) — [PDF](2024doc/GOSIM_China_2024_EmbodiedAI-VLA-YuHuang.pdf)
+
+**相关工作**：
+
 - “具身智能讨论” — [PDF](2024doc/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E8%AE%A8%E8%AE%BA.pdf)
 
 - “Data Issues in Embodied AI” — [PDF](2024doc/Data%20Issues%20in%20Embodied%20AI.pdf)
@@ -185,11 +191,6 @@ The autonomous driving investigations also examined end-to-end approaches, world
 - Medium Poster ["What Data Imperative for Action Learning in Embodied AI? (1)"](https://yuhuang-63908.medium.com/what-data-imperative-for-action-learning-in-embodied-ai-1-5b8cf948c0a4)
 
 - Medium Poster ["What Data Imperative for Action Learning in Embodied AI? (2)"](https://yuhuang-63908.medium.com/what-data-imperative-for-action-learning-in-embodied-ai-2-882c4ade2e7d)
-
-- “GOSIM_China_2024_EmbodiedAI-VLA-YH” (English version) — [PDF](2024doc/GOSIM_China_2024_EmbodiedAI-VLA-YH.pdf)
-
-- “GOSIM_China_2024_EmbodiedAI-VLA-YuHuang” (Chinese version) — [PDF](2024doc/GOSIM_China_2024_EmbodiedAI-VLA-YuHuang.pdf)
-
 
 <a id="deliverable-13"></a>
 
