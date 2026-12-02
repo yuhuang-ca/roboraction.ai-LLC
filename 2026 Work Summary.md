@@ -232,7 +232,9 @@ To be published in 2027
 
 **Note**: Based on MCP, MHS, Dual-System Design (System 1/2) and Embodied Harness Loop
 
-- [ADORA_2_MAX_自动化定量加液实验工作设计.pdf](2026doc/ADORA_2_MAX_自动化定量加液实验工作设计_V6%20HY.pdf)
+- [Chinese.pdf](2026doc/.pdf)
+- [English.pdf](2026doc/.pdf)
+
  
 ### 4.3 · HarnessLoop Project Plan/项目计划：
 
