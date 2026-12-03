@@ -246,8 +246,8 @@ To be published in 2027
 
 - [Chinese version](2026doc/HarnessLoop_%E9%A1%B9%E7%9B%AE%E8%AE%A1%E5%88%92_%E4%B8%AD%E6%96%87%20v5.pdf)
 - [English version](2026doc/HarnessLoop_Project_Plan_English%20v5.pdf)
-- [Slide PPT in Chinese]()
-- [Slide PPt in English]()
+- [Slide PPT in Chinese](2026doc/HarnessLoop%20项目汇报%20中文.pdf)
+- [Slide PPt in English](2026doc/HarnessLoop%20Project%20Briefing%20English.pdf)
 
 ### 4.4 · “An Overview of Emerging Technologies of Autonomous Driving“
 
