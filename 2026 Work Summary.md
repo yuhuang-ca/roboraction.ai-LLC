@@ -122,7 +122,10 @@ Three Harness posters：1）智能体Harness和具身机器人的碰撞； 2）�
 
 **Note**: Physical Prior Constriants, World Model, RSI, Harness (Skills，Atomic Primitive and Memory), AutoResearch, Long Horizon Task Execution, Ego-centric Human Data, OpenAI GPT Astra for High level Planning, High Precision Robot Control, Acceleration of Inference and PnC.
 
-- [高校公司机器人合作研究计划.pdf](2026doc/%E9%AB%98%E6%A0%A1%E5%85%AC%E5%8F%B8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%90%88%E4%BD%9C%E7%A0%94%E7%A9%B6%E8%AE%A1%E5%88%92.pdf) 
+- [高校公司机器人合作研究计划](2026doc/%E9%AB%98%E6%A0%A1%E5%85%AC%E5%8F%B8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%90%88%E4%BD%9C%E7%A0%94%E7%A9%B6%E8%AE%A1%E5%88%92.pdf)
+- [Collaboration Plan of Academic University-Industry Company Research]()
+- [Slide PPT in English]()
+- [Slide PPT in Chinese]()
 
 ### 3.4 · A survey paper "Embodied Agentic Harnesses for Physical Intelligence: A Survey":
 
@@ -242,8 +245,9 @@ To be published in 2027
 **Note**: Physics Engine and Gaussian Splatting based Simulation Data Generation for On-the-fly Agentic Robot Training in a Closed Loop
 
 - [Chinese version](2026doc/HarnessLoop_%E9%A1%B9%E7%9B%AE%E8%AE%A1%E5%88%92_%E4%B8%AD%E6%96%87%20v5.pdf)
-
 - [English version](2026doc/HarnessLoop_Project_Plan_English%20v5.pdf)
+- [Slide PPT in Chinese]()
+- [Slide PPt in English]()
 
 ### 4.4 · “An Overview of Emerging Technologies of Autonomous Driving“
 
