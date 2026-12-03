@@ -235,6 +235,7 @@ To be published in 2027
 - [Chinese version](2026doc/ADORA_2_MAX_自动化定量加液实验工作设计_中文版.pdf)
 - [English version](2026doc/ADORA_2_MAX_Experimental_Design_English.pdf)
 - [Slide PPT (Chinese version)](2026doc/ADORA%20AutoResearch%20化学实验平台项目计划.pdf)
+- [Slide PPT (English version)](2026doc/ADORA%20AutoResearch%20Chemistry%20Platform%20—%20Project%20Plan%20(English).pdf)
  
 ### 4.3 · HarnessLoop Project Plan/项目计划：
 
