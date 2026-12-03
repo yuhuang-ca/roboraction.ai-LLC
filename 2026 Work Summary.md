@@ -124,8 +124,8 @@ Three Harness posters：1）智能体Harness和具身机器人的碰撞； 2）�
 
 - [高校公司机器人合作研究计划](2026doc/%E9%AB%98%E6%A0%A1%E5%85%AC%E5%8F%B8%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%90%88%E4%BD%9C%E7%A0%94%E7%A9%B6%E8%AE%A1%E5%88%92.pdf)
 - [Collaboration Plan of Academic University-Industry Company Research]()
-- [Slide PPT in English]()
-- [Slide PPT in Chinese]()
+- [Slide PPT in English](2026doc/Robotics_Research_Plan_EN_30min.pdf)
+- [Slide PPT in Chinese](2026doc/机器人合作研究计划_中文_30分钟.pdf)
 
 ### 3.4 · A survey paper "Embodied Agentic Harnesses for Physical Intelligence: A Survey":
 
