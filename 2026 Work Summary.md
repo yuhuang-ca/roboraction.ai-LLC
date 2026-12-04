@@ -257,11 +257,12 @@ To be published in 2027
 
 - [Chapter 12.pdf](2026doc/Chapter%2012%20Yu%20Huang%20et%20al.pdf)
 
-### 4.5 · “Research Proposal of Embodied AI: Mathematical Foundations“ 
+### 4.5 · “Research of Embodied AI with Harness and RSI: Mathematical Foundations“ 
 
 **Note**: Mathematical Foundations of Long-Horizon Execution, Agentic Harness and Recursive Self-Improvement for Embodied AI under Physical Constraints
 
-- to be continued......
+- [English version](2026doc/Remember_Complete_Improve_paper.pdf)
+- [Chinese version](2026doc/Remember_Complete_Improve_paper_zh.pdf)
 
 ---
 
