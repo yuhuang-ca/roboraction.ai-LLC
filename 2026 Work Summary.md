@@ -4,7 +4,7 @@
 
 > Data & models · Agent harnesses · Physical intelligence
 
-![2026 年度工作概览：Milestone 1 — 具身数据、物理世界模型与英文专著；Milestone 2 — Harness 框架、EAH-WAM、合作提案与投资调研；Milestone 3 — 安全可靠物理智能、综述、行业调研与两部书稿；Milestone 4 — MCP/MHS、科研自动化与闭环训练计划](assets/reports/2026-overview.svg)
+![2026 年度工作概览：Milestone 1 — 具身数据、物理世界模型与英文专著；Milestone 2 — Harness 框架、EAH-WAM、合作提案与投资调研；Milestone 3 — 安全可靠物理智能、综述、行业调研与两部书稿；Milestone 4 — MCP/MHS、科研自动化、闭环训练计划、自动驾驶章节与 Harness/RSI 数学基础](assets/reports/2026-overview.svg)
 
 ## At a glance · 工作概览
 
@@ -13,14 +13,14 @@
 | Milestone 1 | 具身数据、物理世界模型与英文专著 |
 | Milestone 2 | Harness 框架、EAH-WAM、合作提案与投资调研 |
 | Milestone 3 | 安全可靠物理智能、综述、行业调研与两部书稿 |
-| Milestone 4 | MCP / MHS、化学自动研究与 HarnessLoop 计划（阶段性） |
+| Milestone 4 | MCP / MHS、科研自动化与 HarnessLoop 计划、自动驾驶章节及 Harness / RSI 数学基础 |
 
 > [!NOTE]
 > 两部中文书稿计划于 2027 年出版，当前列为书稿成果。
 
 ## Contents · 导航
 
-[Milestone 1](#milestone-1) · [Milestone 2](#milestone-2) · [Milestone 3](#milestone-3) · [Milestone 4 · 阶段性进展](#milestone-4)
+[Milestone 1](#milestone-1) · [Milestone 2](#milestone-2) · [Milestone 3](#milestone-3) · [Milestone 4](#milestone-4)
 
 ---
 
@@ -110,9 +110,9 @@ Three Harness posters：1）智能体Harness和具身机器人的碰撞； 2）�
 
 ## Milestone 3 · Research synthesis
 
-**Milestone Summary:** Consolidated the research into a wider body of work on safe, reliable physical intelligence, agent harnesses, and recursive self-improvement. Deliverables included the GOSIM'26 Shenzhen presentation, a university-industry robotics collaboration proposal, two survey papers, and follow-up investigations of human action data. A global industry report reviewed leading robotics and embodied foundation model companies across VLA, world-model, and WAM approaches. Two Chinese book drafts, planned for publication by Electronic Industry Press in 2027, organized this knowledge into complementary treatments: one covering embodied intelligence from modular architectures to end-to-end models, and the other covering system platforms, harness engineering, and self-improvement. Their scope also included safety, multi-agent collaboration, benchmarks, evaluation, and scientific applications. Together, these outputs integrated technical surveys, industry analysis, collaboration planning, and book development into a coherent embodied intelligence research agenda.
+**Milestone Summary:** Consolidated the research into a wider body of work on safe, reliable physical intelligence, agent harnesses, and recursive self-improvement. Deliverables included the GOSIM'26 Shenzhen presentation, an expanded bilingual university-industry robotics collaboration plan with presentation materials covering physical priors, world models, harness skills and memory, recursive self-improvement, AutoResearch, long-horizon execution, human data, planning and control, two survey papers, and follow-up investigations of human action data. A global industry report reviewed leading robotics and embodied foundation model companies across VLA, world-model, and WAM approaches. Two Chinese book drafts, planned for publication by Electronic Industry Press in 2027, organized this knowledge into complementary treatments: one covering embodied intelligence from modular architectures to end-to-end models, and the other covering system platforms, harness engineering, and self-improvement. Their scope also included safety, multi-agent collaboration, benchmarks, evaluation, and scientific applications. Together, these outputs integrated technical surveys, industry analysis, collaboration planning, and book development into a coherent embodied intelligence research agenda.
 
-**里程碑概述**：将既有研究整合为一套关于“安全可靠的物理智能”、“智能体驾驭”及“递归式自我提升”的综合研究体系。产出成果包括：GOSIM'26 深圳大会的演示文稿、一项产学研机器人合作提案、两篇综述论文，以及对人类动作数据的进一步深入调研。此外，一份全球行业报告梳理了机器人及具身基础模型领域的领先企业，涵盖了 VLA（视觉-语言-动作模型）、世界模型及 WAM 等技术路径。两部中文著作（计划于 2027 年由电子工业出版社出版）对上述知识进行了系统梳理：其中一部探讨从模块化架构到端到端模型的具身智能技术；另一部则聚焦于系统平台、驾驭工程及自我提升机制。这些内容还涵盖了安全性、多智能体协作、基准测试、评估体系以及科学应用等多个维度。这些产出共同将技术综述、行业分析、合作规划以及书籍编撰整合为一套连贯的具身智能研究议程。
+**里程碑概述**：将既有研究整合为一套关于“安全可靠的物理智能”、“智能体驾驭”及“递归式自我提升”的综合研究体系。产出成果包括：GOSIM'26 深圳大会的演示文稿、扩展后的中英文产学研机器人合作计划及配套演示稿（涵盖物理先验、世界模型、Harness 技能与记忆、递归自我改进、自动研究、长时程执行、人类数据、规划与控制）、两篇综述论文，以及对人类动作数据的进一步深入调研。此外，一份全球行业报告梳理了机器人及具身基础模型领域的领先企业，涵盖了 VLA（视觉-语言-动作模型）、世界模型及 WAM 等技术路径。两部中文著作（计划于 2027 年由电子工业出版社出版）对上述知识进行了系统梳理：其中一部探讨从模块化架构到端到端模型的具身智能技术；另一部则聚焦于系统平台、驾驭工程及自我提升机制。这些内容还涵盖了安全性、多智能体协作、基准测试、评估体系以及科学应用等多个维度。这些产出共同将技术综述、行业分析、合作规划以及书籍编撰整合为一套连贯的具身智能研究议程。
 
 ### 3.1 · PPT for presentation "具身智能体驾驭：从大模型到安全、可靠的物理智能" at GOSIM' 26 Shenzhen：
 
@@ -215,11 +215,11 @@ To be published in 2027
 
 <a id="milestone-4"></a>
 
-## Milestone 4
+## Milestone 4 · Applications & mathematical foundations
 
-**Milestone Summary (provisional; items 4.1–4.3):** Extended embodied agent harness research toward scientific automation and closed-loop robot learning through three initial deliverables. An MCP and MHS introduction documented the interface concepts. The Chemistry AutoResearch proposal outlined automated quantitative liquid dispensing with ADORA_2_MAX, combining MCP, MHS, a System 1/System 2 design, and an embodied harness loop. The bilingual HarnessLoop project plan proposed physics-engine and Gaussian-splatting simulation data generation for on-the-fly robot training in a closed loop. These outputs define initial architecture and project plans; implementation and experimental validation remain outside the outcomes documented here. This summary will be expanded as further milestone work is added.
+**Milestone Summary:** Connected embodied agent interfaces, scientific automation, closed-loop learning, and mathematical foundations across items 4.1–4.5. Deliverables include MCP/MHS research; bilingual ADORA_2_MAX Chemistry AutoResearch designs and project presentations combining System 1/System 2 with an embodied harness loop; and updated bilingual HarnessLoop plans and briefings on physics-engine and Gaussian-splatting simulation data for on-the-fly robot training. The autonomous driving contribution adds a chapter reviewing emerging technologies in a World Scientific volume. A bilingual paper and accompanying presentations develop the mathematical foundations of long-horizon execution, agentic harnesses, and recursive self-improvement under physical constraints. Together, these outputs connect application planning with theoretical research and technical dissemination; the ADORA and HarnessLoop deliverables document proposed systems and project plans.
 
-**里程碑概述（暂定，涵盖 4.1–4.3）：** 本阶段将具身智能体驾驭研究延伸至科研自动化与闭环机器人学习。现有成果包括 MCP 与 MHS 介绍、基于 ADORA_2_MAX 的自动化定量加液实验项目提案，以及中英文 HarnessLoop 项目计划。化学自动研究方案结合 MCP、MHS、系统 1/系统 2 设计与具身 Harness 闭环；HarnessLoop 规划利用物理引擎和高斯泼溅生成仿真数据，支持闭环中的即时机器人训练。目前成果为接口研究、架构设计及项目规划，尚不代表完成系统实现或实验验证；后续将随新增工作继续更新。
+**里程碑概述**：围绕 4.1–4.5，将具身智能体接口、科研自动化、闭环学习与数学基础研究相衔接。成果包括 MCP/MHS 研究；结合系统 1/系统 2 与具身 Harness 闭环的 ADORA_2_MAX 化学自动研究中英文设计方案及项目演示稿；以及更新的 HarnessLoop 中英文项目计划与汇报材料，探讨利用物理引擎和高斯泼溅生成仿真数据，支持即时机器人训练。自动驾驶方向新增 World Scientific 书籍中的新兴技术综述章节；理论方向形成中英文论文及配套演示稿，研究物理约束下长时程任务执行、智能体驾驭与递归自我改进的数学基础。这些成果将应用规划、理论研究与技术传播连接起来，其中 ADORA 和 HarnessLoop 的交付内容为系统设计方案及项目计划。
 
 ### 4.1 · Agentic MCP (Model Context Protocol) and Embodied MHS (Model Hardware Standard)：
 
@@ -238,7 +238,7 @@ To be published in 2027
 - [Chinese version](2026doc/ADORA_2_MAX_自动化定量加液实验工作设计_中文版.pdf)
 - [English version](2026doc/ADORA_2_MAX_Experimental_Design_English.pdf)
 - [Slide PPT (Chinese version)](2026doc/ADORA%20AutoResearch%20化学实验平台项目计划.pdf)
-- [Slide PPT (English version)](2026doc/ADORA%20AutoResearch%20Chemistry%20Platform%20—%20Project%20Plan%20(English).pdf)
+- [Slide PPT (English version)](2026doc/ADORA%20AutoResearch%20Chemistry%20Platform%20—%20Project%20Plan%20%28English%29.pdf)
  
 ### 4.3 · HarnessLoop Project Plan/项目计划：
 
