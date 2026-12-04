@@ -5,14 +5,14 @@
 | 条目 | 类型 | 来源 |
 |---|---|---|
 | 2024-1 · LLVM-AD keynote | 概念插画 / Concept illustration | 概念：driving |
-| 2024-2 · OpenPilot | 概念插画 / Concept illustration | 概念：driving |
+| 2024-2 · OpenPilot | 官方项目演示 / Official project demo | [comma.ai / openpilot 官方项目](https://github.com/commaai/openpilot) · [Video by Greer Viau](https://youtu.be/NmBfgOanCyk) |
 | 2024-3 · 自动驾驶系统开发 | 出版社封面 / Publisher cover | [报告或出版社](https://www.tup.com.cn/booksCenter/book_10025801.html) |
 | 2024-4 · Driving research | 报告原图 / Figure from report | [报告或出版社](../../../2024doc/depth%20image%20based%20self%20driving.pdf) · 4 |
-| 2024-5 · Mixture of Experts | 概念插画 / Concept illustration | 概念：moe |
+| 2024-5 · Mixture of Experts | 用户提供配图 / Supplied illustration | MOE.jpg (supplied by the repository owner) |
 | 2024-6 · Agent tool use | 概念插画 / Concept illustration | 概念：tools |
 | 2024-7 · AI platforms | 概念插画 / Concept illustration | 概念：platform |
 | 2024-8 · Levels of AI agents | 概念插画 / Concept illustration | 概念：agents |
-| 2024-9 · MIPR industry forum | 概念插画 / Concept illustration | 概念：agents |
+| 2024-9 · MIPR industry forum | 会议介绍截图 / Conference overview | 2024 MIPR agent Forum.png (supplied by the repository owner) |
 | 2024-10 · LLM agents in games | 报告原图 / Figure from report | [报告或出版社](../../../2024doc/%E6%B8%B8%E6%88%8F-%E8%AF%AD%E8%A8%80%E5%A4%A7%E6%A8%A1%E5%9E%8B-%E6%99%BA%E4%BD%93-1.pdf) · 36 · GIF 来源：36, 43, 7 |
 | 2024-11 · OpenRA | 官网配图 / Official website image | [报告或出版社](https://www.openra.net/) · OpenRA official website |
 | 2024-12 · Embodied data | 概念插画 / Concept illustration | 概念：data |

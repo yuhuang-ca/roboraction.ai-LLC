@@ -13,13 +13,14 @@
   {
     "key": "2024-2",
     "label": "OpenPilot",
-    "kind": "概念插画 / Concept illustration",
-    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
-    "concept": "driving",
+    "kind": "官方项目演示 / Official project demo",
+    "credit": "https://github.com/commaai/openpilot",
     "poster": "assets/reports/visuals/2024-2.jpg",
     "thumb": "assets/reports/visuals/2024-2-thumb.jpg",
     "display": "assets/reports/visuals/2024-2.jpg",
-    "frames": []
+    "frames": [],
+    "locator": "README demo thumbnail; video by Greer Viau",
+    "source_image": "https://github.com/commaai/openpilot/assets/8762862/2f7112ae-f748-4f39-b617-fabd689c3772"
   },
   {
     "key": "2024-3",
@@ -45,9 +46,8 @@
   {
     "key": "2024-5",
     "label": "Mixture of Experts",
-    "kind": "概念插画 / Concept illustration",
-    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
-    "concept": "moe",
+    "kind": "用户提供配图 / Supplied illustration",
+    "credit": "MOE.jpg (supplied by the repository owner)",
     "poster": "assets/reports/visuals/2024-5.jpg",
     "thumb": "assets/reports/visuals/2024-5-thumb.jpg",
     "display": "assets/reports/visuals/2024-5.jpg",
@@ -89,9 +89,8 @@
   {
     "key": "2024-9",
     "label": "MIPR industry forum",
-    "kind": "概念插画 / Concept illustration",
-    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
-    "concept": "agents",
+    "kind": "会议介绍截图 / Conference overview",
+    "credit": "2024 MIPR agent Forum.png (supplied by the repository owner)",
     "poster": "assets/reports/visuals/2024-9.jpg",
     "thumb": "assets/reports/visuals/2024-9-thumb.jpg",
     "display": "assets/reports/visuals/2024-9.jpg",

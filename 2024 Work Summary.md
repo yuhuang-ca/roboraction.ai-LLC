@@ -94,9 +94,9 @@ The autonomous driving investigations also examined end-to-end approaches, world
 ### 2. Work with OpenPilot
 
 
-<p align="center"><a href="2024doc/OpenPilot%E5%BC%80%E5%8F%91%E9%80%94%E5%BE%84.pptx"><img src="assets/reports/visuals/2024-2.jpg" width="640" alt="OpenPilot — 概念插画 / Concept illustration" /></a></p>
+<p align="center"><a href="https://youtu.be/NmBfgOanCyk"><img src="assets/reports/visuals/2024-2.jpg" width="640" alt="OpenPilot — 官方项目演示 / Official project demo" /></a></p>
 
-<sub>概念插画 / Concept illustration</sub>
+<sub>官方项目演示 / Official project demo · <a href="https://github.com/commaai/openpilot">comma.ai / openpilot</a> · Video by Greer Viau · 点击观看演示</sub>
 
 - "OpenPilot开发途径" — [PPTX](2024doc/OpenPilot%E5%BC%80%E5%8F%91%E9%80%94%E5%BE%84.pptx)
 
@@ -147,9 +147,9 @@ The autonomous driving investigations also examined end-to-end approaches, world
 ### 5. Investigation of MOE
 
 
-<p align="center"><a href="2024doc/LLM%E4%B8%AD%E7%9A%84%E6%B7%B7%E5%90%88%E4%B8%93%E5%AE%B6.pdf"><img src="assets/reports/visuals/2024-5.jpg" width="640" alt="Mixture of Experts — 概念插画 / Concept illustration" /></a></p>
+<p align="center"><a href="2024doc/LLM%E4%B8%AD%E7%9A%84%E6%B7%B7%E5%90%88%E4%B8%93%E5%AE%B6.pdf"><img src="assets/reports/visuals/2024-5.jpg" width="640" alt="Mixture of Experts — 用户提供配图 / Supplied illustration" /></a></p>
 
-<sub>概念插画 / Concept illustration</sub>
+<sub>用户提供配图 / Supplied illustration</sub>
    
 - "LLM中的混合专家" — [PDF](2024doc/LLM%E4%B8%AD%E7%9A%84%E6%B7%B7%E5%90%88%E4%B8%93%E5%AE%B6.pdf)
 
@@ -206,9 +206,9 @@ The autonomous driving investigations also examined end-to-end approaches, world
 ### 9. Industry Forum “The Age of Industrial AI Agents: Opportunities & Challenges”, IEEE MIPR’ 2024
 
 
-<p align="center"><a href="2024doc/Yu-Huang_Levels%20of%20AI%20Agents.pdf"><img src="assets/reports/visuals/2024-9.jpg" width="640" alt="MIPR industry forum — 概念插画 / Concept illustration" /></a></p>
+<p align="center"><a href="2024doc/Yu-Huang_Levels%20of%20AI%20Agents.pdf"><img src="assets/reports/visuals/2024-9.jpg" width="800" alt="MIPR industry forum — 会议介绍截图 / Conference overview" /></a></p>
 
-<sub>概念插画 / Concept illustration</sub>
+<sub>会议介绍截图 / Conference overview</sub>
 
 - [Conference website](https://sites.google.com/view/mipr2024/innovation-forums/innovation-forums-2)
 
