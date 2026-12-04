@@ -4,7 +4,11 @@
 
 From autonomous driving and AI agents to embodied data infrastructure, agent harnesses and physical intelligence.
 
-![2024—2026 三年研究脉络：2024 自动驾驶与智能体基础；2025 具身数据与软件基础；2026 智能体驾驭与研究整合。](assets/reports/overview.svg)
+**52 个工作条目 · 3 年研究脉络 · 图像导航 / Visual research portfolio**
+
+![从自动驾驶到具身智能：三年研究概念插画](assets/reports/visuals/journey.jpg)
+
+<sub>概念插画 / Concept illustration · Autonomous driving → Embodied data → Agent harnesses & scientific automation</sub>
 
 ## Explore the reports · 年度导航
 
@@ -23,6 +27,17 @@ From autonomous driving and AI agents to embodied data infrastructure, agent har
 
 [查看完整报告 / Read the full report](2024%20Work%20Summary.md)
 
+<table>
+<tr>
+<td width="33%" align="center"><a href="2024%20Work%20Summary.md#deliverable-3"><img src="assets/reports/visuals/2024-3-thumb.jpg" width="250" alt="自动驾驶系统开发" /></a><br/><a href="2024%20Work%20Summary.md#deliverable-3"><b>3 · 自动驾驶系统开发</b></a></td>
+<td width="33%" align="center"><a href="2024%20Work%20Summary.md#deliverable-10"><img src="assets/reports/visuals/2024-10-thumb.jpg" width="250" alt="LLM agents in games" /></a><br/><a href="2024%20Work%20Summary.md#deliverable-10"><b>10 · LLM agents in games</b></a></td>
+<td width="33%" align="center"><a href="2024%20Work%20Summary.md#deliverable-15"><img src="assets/reports/visuals/2024-15-thumb.jpg" width="250" alt="CoRL conference notes" /></a><br/><a href="2024%20Work%20Summary.md#deliverable-15"><b>15 · CoRL conference notes</b></a></td>
+</tr>
+</table>
+
+<details>
+<summary><b>年度总结 / Bilingual annual summary</b></summary>
+
 The 2024 work connected autonomous driving research with an expanding focus on large language models, AI agents, and embodied intelligence. Autonomous driving deliverables included the WACV LLVM-AD keynote, the co-authored book 自动驾驶系统开发 (Autonomous Driving System Development), and technical studies of OpenPilot development and deployment pathways, dataset formats, depth-based driving, and sensor fusion. LLM and agent research covered mixture-of-experts models, model merging, tool use and function calling, agent architectures, application platforms, and AI devices, alongside the paper on levels of AI agents and contributions to the Moxin open-source language model research. Application-oriented investigations explored LLM agents in games and OpenRA, while embodied AI work examined data challenges, vision-language-action models, and annotation tools. Presentations and materials for WACV, MIPR, and GOSIM, together with CoRL conference notes, complemented the publications and technical reports. Collectively, these deliverables established a research and knowledge-sharing foundation spanning autonomous systems, agent capabilities, open-source AI, and the data requirements of embodied intelligence.
 
 2024 年的工作将自动驾驶研究与大语言模型、AI 智能体（AI Agents）及具身智能（Embodied Intelligence）等日益受到关注的领域紧密结合。在自动驾驶方面，相关成果包括：在 WACV 会议上发表的“LLVM-AD”主题演讲；合著书籍《自动驾驶系统开发》；以及针对 OpenPilot 开发与部署路径、数据集格式、基于深度信息的驾驶技术，以及传感器融合技术所开展的各项研究。在大语言模型与智能体领域，研究涵盖了专家混合模型（MoE）、模型融合、工具使用与函数调用、智能体架构、应用平台及 AI 硬件设备；此外还包括关于 AI 智能体分级体系的论文，以及对“墨芯”（Moxin）开源语言模型研究的贡献。在应用导向的研究方面，团队探索了大语言模型智能体在游戏（如 OpenRA）中的应用；在具身智能领域，则重点探讨了数据挑战、视觉-语言-动作（VLA）模型以及标注工具。此外，在 WACV、MIPR 和 GOSIM 会议上的演讲与相关资料，以及 CoRL 会议的参会笔记，进一步丰富了上述研究成果与技术报告的内容。这些工作共同构建了一个涵盖自动驾驶系统、智能体能力、开源 AI 以及具身智能数据需求的研究与知识共享基础。
@@ -31,9 +46,22 @@ The autonomous driving investigations also examined end-to-end approaches, world
 
 自动驾驶调研还补充了端到端方法、世界模型，以及两份基于 LLM 的自动驾驶智能体研究材料。
 
+</details>
+
 ## 2025 · Annual report
 
 [查看完整报告 / Read the full report](2025%20Work%20Summary.md)
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="2025%20Work%20Summary.md#deliverable-1"><img src="assets/reports/visuals/2025-1-thumb.jpg" width="250" alt="Physical world models" /></a><br/><a href="2025%20Work%20Summary.md#deliverable-1"><b>1 · Physical world models</b></a></td>
+<td width="33%" align="center"><a href="2025%20Work%20Summary.md#deliverable-7"><img src="assets/reports/visuals/2025-7-thumb.jpg" width="250" alt="Dorabot proposal" /></a><br/><a href="2025%20Work%20Summary.md#deliverable-7"><b>7 · Dorabot proposal</b></a></td>
+<td width="33%" align="center"><a href="2025%20Work%20Summary.md#deliverable-14"><img src="assets/reports/visuals/2025-14-thumb.jpg" width="250" alt="Moxin-VLM / VLA" /></a><br/><a href="2025%20Work%20Summary.md#deliverable-14"><b>14 · Moxin-VLM / VLA</b></a></td>
+</tr>
+</table>
+
+<details>
+<summary><b>年度总结 / Bilingual annual summary</b></summary>
 
 In 2025, the work built the research, data and middleware foundation for embodied AI, and established a public presence for it in the open-source and research communities.
 
@@ -51,9 +79,22 @@ The publication portfolio also included Open-Source Multimodal Moxin Models with
 
 论文成果还包括《Open-Source Multimodal Moxin Models with Moxin-VLM and Moxin-VLA》，将软件与数据研究延伸至开源多模态模型。
 
+</details>
+
 ## 2026 · Annual report
 
 [查看完整报告 / Read the full report](2026%20Work%20Summary.md)
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="2026%20Work%20Summary.md#work-1-4"><img src="assets/reports/visuals/2026-1.4-thumb.jpg" width="250" alt="Autonomous Driving Handbook" /></a><br/><a href="2026%20Work%20Summary.md#work-1-4"><b>1.4 · Autonomous Driving Handbook</b></a></td>
+<td width="33%" align="center"><a href="2026%20Work%20Summary.md#work-4-2"><img src="assets/reports/visuals/2026-4.2-thumb.jpg" width="250" alt="Chemistry AutoResearch" /></a><br/><a href="2026%20Work%20Summary.md#work-4-2"><b>4.2 · Chemistry AutoResearch</b></a></td>
+<td width="33%" align="center"><a href="2026%20Work%20Summary.md#work-4-5"><img src="assets/reports/visuals/2026-4.5-thumb.jpg" width="250" alt="Remember, Complete, Improve" /></a><br/><a href="2026%20Work%20Summary.md#work-4-5"><b>4.5 · Remember, Complete, Improve</b></a></td>
+</tr>
+</table>
+
+<details>
+<summary><b>年度总结 / Bilingual annual summary</b></summary>
 
 ### Milestone 1
 
@@ -79,6 +120,9 @@ The publication portfolio also included Open-Source Multimodal Moxin Models with
 
 **里程碑概述**：围绕 4.1–4.5，将具身智能体接口、科研自动化、闭环学习与数学基础研究相衔接。成果包括 MCP/MHS 研究；结合系统 1/系统 2 与具身 Harness 闭环的 ADORA_2_MAX 化学自动研究中英文设计方案及项目演示稿；以及更新的 HarnessLoop 中英文项目计划与汇报材料，探讨利用物理引擎和高斯泼溅生成仿真数据，支持即时机器人训练。自动驾驶方向新增 World Scientific 书籍中的新兴技术综述章节；理论方向形成中英文论文及配套演示稿，研究物理约束下长时程任务执行、智能体驾驭与递归自我改进的数学基础。这些成果将应用规划、理论研究与技术传播连接起来，其中 ADORA 和 HarnessLoop 的交付内容为系统设计方案及项目计划。
 
+</details>
+
 ---
 
 [首页 / Home](README.md) · [2024](2024%20Work%20Summary.md) · [2025](2025%20Work%20Summary.md) · [2026](2026%20Work%20Summary.md)
+

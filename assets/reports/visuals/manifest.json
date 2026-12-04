@@ -1,0 +1,613 @@
+[
+  {
+    "key": "2024-1",
+    "label": "LLVM-AD keynote",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "driving",
+    "poster": "assets/reports/visuals/2024-1.jpg",
+    "thumb": "assets/reports/visuals/2024-1-thumb.jpg",
+    "display": "assets/reports/visuals/2024-1.jpg",
+    "frames": []
+  },
+  {
+    "key": "2024-2",
+    "label": "OpenPilot",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "driving",
+    "poster": "assets/reports/visuals/2024-2.jpg",
+    "thumb": "assets/reports/visuals/2024-2-thumb.jpg",
+    "display": "assets/reports/visuals/2024-2.jpg",
+    "frames": []
+  },
+  {
+    "key": "2024-3",
+    "label": "自动驾驶系统开发",
+    "kind": "出版社封面 / Publisher cover",
+    "credit": "https://www.tup.com.cn/booksCenter/book_10025801.html",
+    "poster": "assets/reports/visuals/2024-3.jpg",
+    "thumb": "assets/reports/visuals/2024-3-thumb.jpg",
+    "display": "assets/reports/visuals/2024-3.jpg",
+    "frames": []
+  },
+  {
+    "key": "2024-4",
+    "label": "Driving research",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2024doc/depth%20image%20based%20self%20driving.pdf",
+    "locator": 4,
+    "poster": "assets/reports/visuals/2024-4.jpg",
+    "thumb": "assets/reports/visuals/2024-4-thumb.jpg",
+    "display": "assets/reports/visuals/2024-4.jpg",
+    "frames": []
+  },
+  {
+    "key": "2024-5",
+    "label": "Mixture of Experts",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "moe",
+    "poster": "assets/reports/visuals/2024-5.jpg",
+    "thumb": "assets/reports/visuals/2024-5-thumb.jpg",
+    "display": "assets/reports/visuals/2024-5.jpg",
+    "frames": []
+  },
+  {
+    "key": "2024-6",
+    "label": "Agent tool use",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "tools",
+    "poster": "assets/reports/visuals/2024-6.jpg",
+    "thumb": "assets/reports/visuals/2024-6-thumb.jpg",
+    "display": "assets/reports/visuals/2024-6.jpg",
+    "frames": []
+  },
+  {
+    "key": "2024-7",
+    "label": "AI platforms",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "platform",
+    "poster": "assets/reports/visuals/2024-7.jpg",
+    "thumb": "assets/reports/visuals/2024-7-thumb.jpg",
+    "display": "assets/reports/visuals/2024-7.jpg",
+    "frames": []
+  },
+  {
+    "key": "2024-8",
+    "label": "Levels of AI agents",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "agents",
+    "poster": "assets/reports/visuals/2024-8.jpg",
+    "thumb": "assets/reports/visuals/2024-8-thumb.jpg",
+    "display": "assets/reports/visuals/2024-8.jpg",
+    "frames": []
+  },
+  {
+    "key": "2024-9",
+    "label": "MIPR industry forum",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "agents",
+    "poster": "assets/reports/visuals/2024-9.jpg",
+    "thumb": "assets/reports/visuals/2024-9-thumb.jpg",
+    "display": "assets/reports/visuals/2024-9.jpg",
+    "frames": []
+  },
+  {
+    "key": "2024-10",
+    "label": "LLM agents in games",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2024doc/%E6%B8%B8%E6%88%8F-%E8%AF%AD%E8%A8%80%E5%A4%A7%E6%A8%A1%E5%9E%8B-%E6%99%BA%E4%BD%93-1.pdf",
+    "locator": 36,
+    "poster": "assets/reports/visuals/2024-10.jpg",
+    "thumb": "assets/reports/visuals/2024-10-thumb.jpg",
+    "display": "assets/reports/visuals/2024-10.gif",
+    "frames": [
+      36,
+      43,
+      7
+    ]
+  },
+  {
+    "key": "2024-11",
+    "label": "OpenRA",
+    "kind": "官网配图 / Official website image",
+    "credit": "https://www.openra.net/",
+    "locator": "OpenRA official website",
+    "poster": "assets/reports/visuals/2024-11.jpg",
+    "thumb": "assets/reports/visuals/2024-11-thumb.jpg",
+    "display": "assets/reports/visuals/2024-11.jpg",
+    "frames": []
+  },
+  {
+    "key": "2024-12",
+    "label": "Embodied data",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "data",
+    "poster": "assets/reports/visuals/2024-12.jpg",
+    "thumb": "assets/reports/visuals/2024-12-thumb.jpg",
+    "display": "assets/reports/visuals/2024-12.jpg",
+    "frames": []
+  },
+  {
+    "key": "2024-13",
+    "label": "Moxin open models",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "moxin",
+    "poster": "assets/reports/visuals/2024-13.jpg",
+    "thumb": "assets/reports/visuals/2024-13-thumb.jpg",
+    "display": "assets/reports/visuals/2024-13.jpg",
+    "frames": []
+  },
+  {
+    "key": "2024-14",
+    "label": "Data annotation",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2024doc/Data%20Annotation.pdf",
+    "locator": 4,
+    "poster": "assets/reports/visuals/2024-14.jpg",
+    "thumb": "assets/reports/visuals/2024-14-thumb.jpg",
+    "display": "assets/reports/visuals/2024-14.jpg",
+    "frames": []
+  },
+  {
+    "key": "2024-15",
+    "label": "CoRL conference notes",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2024doc/CoRL%E2%80%9924%20%E4%BC%9A%E8%AE%AE%E7%AE%80%E8%AE%B0.docx",
+    "locator": "word/media/image17.jpg",
+    "poster": "assets/reports/visuals/2024-15.jpg",
+    "thumb": "assets/reports/visuals/2024-15-thumb.jpg",
+    "display": "assets/reports/visuals/2024-15.gif",
+    "frames": [
+      "word/media/image17.jpg",
+      "word/media/image26.jpg",
+      "word/media/image11.jpg",
+      "word/media/image33.jpg"
+    ]
+  },
+  {
+    "key": "2025-1",
+    "label": "Physical world models",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2025doc/Physics%20Engine%20%2B%20CV%20%2B%20LLM%201.pptx",
+    "locator": "ppt/media/image1.png",
+    "poster": "assets/reports/visuals/2025-1.jpg",
+    "thumb": "assets/reports/visuals/2025-1-thumb.jpg",
+    "display": "assets/reports/visuals/2025-1.gif",
+    "frames": [
+      "ppt/media/image1.png",
+      "ppt/media/image2.png",
+      "ppt/media/image10.png"
+    ]
+  },
+  {
+    "key": "2025-2",
+    "label": "Inference-time scaling",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "reasoning",
+    "poster": "assets/reports/visuals/2025-2.jpg",
+    "thumb": "assets/reports/visuals/2025-2-thumb.jpg",
+    "display": "assets/reports/visuals/2025-2.jpg",
+    "frames": []
+  },
+  {
+    "key": "2025-3",
+    "label": "Robot skill learning",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2025doc/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8A%80%E8%83%BD%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95.pdf",
+    "locator": 17,
+    "poster": "assets/reports/visuals/2025-3.jpg",
+    "thumb": "assets/reports/visuals/2025-3-thumb.jpg",
+    "display": "assets/reports/visuals/2025-3.gif",
+    "frames": [
+      17,
+      45,
+      81
+    ]
+  },
+  {
+    "key": "2025-4",
+    "label": "OS2ATC keynote",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2025doc/OS2ATC_2025_3_25_%E9%BB%84%E6%B5%B4.pdf",
+    "locator": 35,
+    "poster": "assets/reports/visuals/2025-4.jpg",
+    "thumb": "assets/reports/visuals/2025-4-thumb.jpg",
+    "display": "assets/reports/visuals/2025-4.jpg",
+    "frames": []
+  },
+  {
+    "key": "2025-5",
+    "label": "Robot training data",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "data",
+    "poster": "assets/reports/visuals/2025-5.jpg",
+    "thumb": "assets/reports/visuals/2025-5-thumb.jpg",
+    "display": "assets/reports/visuals/2025-5.jpg",
+    "frames": []
+  },
+  {
+    "key": "2025-6",
+    "label": "Open Atom · Changsha",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "data",
+    "poster": "assets/reports/visuals/2025-6.jpg",
+    "thumb": "assets/reports/visuals/2025-6-thumb.jpg",
+    "display": "assets/reports/visuals/2025-6.jpg",
+    "frames": []
+  },
+  {
+    "key": "2025-7",
+    "label": "Dorabot proposal",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2025doc/Dorabot%20%E9%A1%B9%E7%9B%AE.pdf",
+    "locator": 3,
+    "poster": "assets/reports/visuals/2025-7.jpg",
+    "thumb": "assets/reports/visuals/2025-7-thumb.jpg",
+    "display": "assets/reports/visuals/2025-7.jpg",
+    "frames": []
+  },
+  {
+    "key": "2025-8",
+    "label": "Dora-rs middleware",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "interfaces",
+    "poster": "assets/reports/visuals/2025-8.jpg",
+    "thumb": "assets/reports/visuals/2025-8-thumb.jpg",
+    "display": "assets/reports/visuals/2025-8.jpg",
+    "frames": []
+  },
+  {
+    "key": "2025-9",
+    "label": "Open Atom · Chongqing",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "collaboration",
+    "poster": "assets/reports/visuals/2025-9.jpg",
+    "thumb": "assets/reports/visuals/2025-9-thumb.jpg",
+    "display": "assets/reports/visuals/2025-9.jpg",
+    "frames": []
+  },
+  {
+    "key": "2025-10",
+    "label": "COSCon · Data platform",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2025doc/coscon25-slides-YuHuang-embodiedAI-update.pdf",
+    "locator": 1,
+    "poster": "assets/reports/visuals/2025-10.jpg",
+    "thumb": "assets/reports/visuals/2025-10-thumb.jpg",
+    "display": "assets/reports/visuals/2025-10.gif",
+    "frames": [
+      1,
+      8,
+      23
+    ]
+  },
+  {
+    "key": "2025-11",
+    "label": "MIPR embodied AI forum",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2025doc/MIPR%202025%20EAI-YuHuang.pdf",
+    "locator": 7,
+    "poster": "assets/reports/visuals/2025-11.jpg",
+    "thumb": "assets/reports/visuals/2025-11-thumb.jpg",
+    "display": "assets/reports/visuals/2025-11.jpg",
+    "frames": []
+  },
+  {
+    "key": "2025-12",
+    "label": "Embodied AI book draft",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "books",
+    "poster": "assets/reports/visuals/2025-12.jpg",
+    "thumb": "assets/reports/visuals/2025-12-thumb.jpg",
+    "display": "assets/reports/visuals/2025-12.jpg",
+    "frames": []
+  },
+  {
+    "key": "2025-13",
+    "label": "LeRobot",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2025doc/安装和使用%20SO101.pdf",
+    "locator": 5,
+    "poster": "assets/reports/visuals/2025-13.jpg",
+    "thumb": "assets/reports/visuals/2025-13-thumb.jpg",
+    "display": "assets/reports/visuals/2025-13.gif",
+    "frames": [
+      5,
+      7,
+      5
+    ]
+  },
+  {
+    "key": "2025-14",
+    "label": "Moxin-VLM / VLA",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "moxin",
+    "poster": "assets/reports/visuals/2025-14.jpg",
+    "thumb": "assets/reports/visuals/2025-14-thumb.jpg",
+    "display": "assets/reports/visuals/2025-14.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-1.1",
+    "label": "Embodied data solutions",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2026doc/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E6%95%B0%E6%8D%AE%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88.pdf",
+    "locator": 2,
+    "poster": "assets/reports/visuals/2026-1.1.jpg",
+    "thumb": "assets/reports/visuals/2026-1.1-thumb.jpg",
+    "display": "assets/reports/visuals/2026-1.1.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-1.2",
+    "label": "Human action data",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2026doc/%E4%BA%BA%E7%B1%BB%E5%8A%A8%E4%BD%9C%E6%95%B0%E6%8D%AE.pdf",
+    "locator": 6,
+    "poster": "assets/reports/visuals/2026-1.2.jpg",
+    "thumb": "assets/reports/visuals/2026-1.2-thumb.jpg",
+    "display": "assets/reports/visuals/2026-1.2.gif",
+    "frames": [
+      6,
+      43,
+      34
+    ]
+  },
+  {
+    "key": "2026-1.3",
+    "label": "Physics + CV + LLM",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2026doc/Physics%20%2BCV%20%2B%20LLM%205.pptx",
+    "locator": "ppt/media/image3.png",
+    "poster": "assets/reports/visuals/2026-1.3.jpg",
+    "thumb": "assets/reports/visuals/2026-1.3-thumb.jpg",
+    "display": "assets/reports/visuals/2026-1.3.gif",
+    "frames": [
+      "ppt/media/image3.png",
+      "ppt/media/image2.png",
+      "ppt/media/image7.png"
+    ]
+  },
+  {
+    "key": "2026-1.4",
+    "label": "Autonomous Driving Handbook",
+    "kind": "出版社封面 / Publisher cover",
+    "credit": "https://link.springer.com/book/10.1007/978-981-95-3725-9",
+    "poster": "assets/reports/visuals/2026-1.4.jpg",
+    "thumb": "assets/reports/visuals/2026-1.4-thumb.jpg",
+    "display": "assets/reports/visuals/2026-1.4.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-2.1",
+    "label": "M-Robots workshop",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "platform",
+    "poster": "assets/reports/visuals/2026-2.1.jpg",
+    "thumb": "assets/reports/visuals/2026-2.1-thumb.jpg",
+    "display": "assets/reports/visuals/2026-2.1.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-2.2",
+    "label": "EAH-WAM",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2026doc/%E6%99%BA%E8%83%BD%E4%BD%93Harness%E5%92%8C%E5%85%B7%E8%BA%AB%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E7%A2%B0%E6%92%9E.pdf",
+    "locator": 1,
+    "poster": "assets/reports/visuals/2026-2.2.jpg",
+    "thumb": "assets/reports/visuals/2026-2.2-thumb.jpg",
+    "display": "assets/reports/visuals/2026-2.2.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-2.3",
+    "label": "ENPIRE collaboration",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2026doc/%E5%A4%8D%E7%8E%B0NV%E7%9A%84ENPIRE%E6%96%B9%E6%B3%95.docx",
+    "locator": "word/media/image1.png",
+    "poster": "assets/reports/visuals/2026-2.3.jpg",
+    "thumb": "assets/reports/visuals/2026-2.3-thumb.jpg",
+    "display": "assets/reports/visuals/2026-2.3.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-2.4",
+    "label": "WAM harness proposal",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "world",
+    "poster": "assets/reports/visuals/2026-2.4.jpg",
+    "thumb": "assets/reports/visuals/2026-2.4-thumb.jpg",
+    "display": "assets/reports/visuals/2026-2.4.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-2.5",
+    "label": "Embodied AI investment",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "industry",
+    "poster": "assets/reports/visuals/2026-2.5.jpg",
+    "thumb": "assets/reports/visuals/2026-2.5-thumb.jpg",
+    "display": "assets/reports/visuals/2026-2.5.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-2.6",
+    "label": "AI Agent Harness",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2026doc/AI%20Agent%20Harness%201.pptx",
+    "locator": "ppt/media/image14.png",
+    "poster": "assets/reports/visuals/2026-2.6.jpg",
+    "thumb": "assets/reports/visuals/2026-2.6-thumb.jpg",
+    "display": "assets/reports/visuals/2026-2.6.gif",
+    "frames": [
+      "ppt/media/image14.png",
+      "ppt/media/image15.png",
+      "ppt/media/image12.png"
+    ]
+  },
+  {
+    "key": "2026-2.7",
+    "label": "Embodied Agentic Harness",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "embodied",
+    "poster": "assets/reports/visuals/2026-2.7.jpg",
+    "thumb": "assets/reports/visuals/2026-2.7-thumb.jpg",
+    "display": "assets/reports/visuals/2026-2.7.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-3.1",
+    "label": "Safe physical intelligence",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "harness",
+    "poster": "assets/reports/visuals/2026-3.1.jpg",
+    "thumb": "assets/reports/visuals/2026-3.1-thumb.jpg",
+    "display": "assets/reports/visuals/2026-3.1.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-3.2",
+    "label": "Robotics collaboration",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "collaboration",
+    "poster": "assets/reports/visuals/2026-3.2.jpg",
+    "thumb": "assets/reports/visuals/2026-3.2-thumb.jpg",
+    "display": "assets/reports/visuals/2026-3.2.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-3.4",
+    "label": "Harness survey",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "survey",
+    "poster": "assets/reports/visuals/2026-3.4.jpg",
+    "thumb": "assets/reports/visuals/2026-3.4-thumb.jpg",
+    "display": "assets/reports/visuals/2026-3.4.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-3.5",
+    "label": "RSI survey",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "rsi",
+    "poster": "assets/reports/visuals/2026-3.5.jpg",
+    "thumb": "assets/reports/visuals/2026-3.5-thumb.jpg",
+    "display": "assets/reports/visuals/2026-3.5.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-3.6",
+    "label": "Human action data 2 / 3",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2026doc/%E4%BA%BA%E7%B1%BB%E5%8A%A8%E4%BD%9C%E6%95%B0%E6%8D%AE%202.pdf",
+    "locator": 34,
+    "poster": "assets/reports/visuals/2026-3.6.jpg",
+    "thumb": "assets/reports/visuals/2026-3.6-thumb.jpg",
+    "display": "assets/reports/visuals/2026-3.6.gif",
+    "frames": [
+      34,
+      10,
+      7
+    ]
+  },
+  {
+    "key": "2026-3.7",
+    "label": "Global industry landscape",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "industry",
+    "poster": "assets/reports/visuals/2026-3.7.jpg",
+    "thumb": "assets/reports/visuals/2026-3.7-thumb.jpg",
+    "display": "assets/reports/visuals/2026-3.7.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-3.8",
+    "label": "Two embodied AI book drafts",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "books",
+    "poster": "assets/reports/visuals/2026-3.8.jpg",
+    "thumb": "assets/reports/visuals/2026-3.8-thumb.jpg",
+    "display": "assets/reports/visuals/2026-3.8.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-4.1",
+    "label": "MCP / MHS",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "interfaces",
+    "poster": "assets/reports/visuals/2026-4.1.jpg",
+    "thumb": "assets/reports/visuals/2026-4.1-thumb.jpg",
+    "display": "assets/reports/visuals/2026-4.1.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-4.2",
+    "label": "Chemistry AutoResearch",
+    "kind": "报告原图 / Figure from report",
+    "credit": "2026doc/ADORA_2_MAX_自动化定量加液实验工作设计_中文版.pdf",
+    "locator": 2,
+    "poster": "assets/reports/visuals/2026-4.2.jpg",
+    "thumb": "assets/reports/visuals/2026-4.2-thumb.jpg",
+    "display": "assets/reports/visuals/2026-4.2.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-4.3",
+    "label": "HarnessLoop",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "harnessloop",
+    "poster": "assets/reports/visuals/2026-4.3.jpg",
+    "thumb": "assets/reports/visuals/2026-4.3-thumb.jpg",
+    "display": "assets/reports/visuals/2026-4.3.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-4.4",
+    "label": "Autonomous driving chapter",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "driving",
+    "poster": "assets/reports/visuals/2026-4.4.jpg",
+    "thumb": "assets/reports/visuals/2026-4.4-thumb.jpg",
+    "display": "assets/reports/visuals/2026-4.4.jpg",
+    "frames": []
+  },
+  {
+    "key": "2026-4.5",
+    "label": "Remember, Complete, Improve",
+    "kind": "概念插画 / Concept illustration",
+    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
+    "concept": "rsi",
+    "poster": "assets/reports/visuals/2026-4.5.jpg",
+    "thumb": "assets/reports/visuals/2026-4.5-thumb.jpg",
+    "display": "assets/reports/visuals/2026-4.5.jpg",
+    "frames": []
+  }
+]
