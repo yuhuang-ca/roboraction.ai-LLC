@@ -143,9 +143,9 @@ The publication portfolio also included Open-Source Multimodal Moxin Models with
 ### 5. Report of data construction for robot model training (based on NV GR00T work)
 
 
-<p align="center"><a href="2025doc/%E6%9E%84%E5%BB%BA%E8%AE%AD%E7%BB%83%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B%E7%9A%84%E6%95%B0%E6%8D%AE%E9%9B%86.pdf"><img src="assets/reports/visuals/2025-5.jpg" width="640" alt="Robot training data — 概念插画 / Concept illustration" /></a></p>
+<p align="center"><a href="2025doc/%E6%9E%84%E5%BB%BA%E8%AE%AD%E7%BB%83%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B%E7%9A%84%E6%95%B0%E6%8D%AE%E9%9B%86.pdf"><img src="assets/reports/visuals/2025-5.png" width="900" alt="Robot training data — 用户提供原图 / Supplied figure" /></a></p>
 
-<sub>概念插画 / Concept illustration</sub>
+<sub>用户提供原图 / Supplied figure</sub>
 
 - "构建训练机器人基础模型的数据集" — [PDF](2025doc/%E6%9E%84%E5%BB%BA%E8%AE%AD%E7%BB%83%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B%E7%9A%84%E6%95%B0%E6%8D%AE%E9%9B%86.pdf)
 
@@ -221,9 +221,9 @@ The publication portfolio also included Open-Source Multimodal Moxin Models with
 ### 11. Organized industry innovation forum “Embodied AI” at IEEE MIPR'25, San Jose
 
 
-<p align="center"><a href="2025doc/MIPR%202025%20EAI-YuHuang.pdf"><img src="assets/reports/visuals/2025-11.jpg" width="640" alt="MIPR embodied AI forum — 报告原图 / Figure from report" /></a></p>
+<p align="center"><a href="2025doc/MIPR%202025%20EAI-YuHuang.pdf"><img src="assets/reports/visuals/2025-11.png" width="900" alt="MIPR embodied AI forum — 用户提供原图 / Supplied figure" /></a></p>
 
-<sub>报告原图 / Figure from report · 来源位置：7</sub>
+<sub>用户提供原图 / Supplied figure</sub>
 
 - [Conference website](https://sites.google.com/view/mipr-2025/innovation-forums/embodied-ai-ushering-in-the-next-era-of-intelligent-systems)
 

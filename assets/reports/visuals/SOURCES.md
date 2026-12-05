@@ -4,7 +4,7 @@
 
 | 条目 | 类型 | 来源 |
 |---|---|---|
-| 2024-1 · LLVM-AD keynote | 概念插画 / Concept illustration | 概念：driving |
+| 2024-1 · LLVM-AD keynote | 用户提供原图 / Supplied figure | workshop.png（用户提供） |
 | 2024-2 · OpenPilot | 官方项目演示 / Official project demo | [comma.ai / openpilot 官方项目](https://github.com/commaai/openpilot) · [Video by Greer Viau](https://youtu.be/NmBfgOanCyk) |
 | 2024-3 · 自动驾驶系统开发 | 出版社封面 / Publisher cover | [报告或出版社](https://www.tup.com.cn/booksCenter/book_10025801.html) |
 | 2024-4 · Driving research | 报告原图 / Figure from report | [报告或出版社](../../../2024doc/depth%20image%20based%20self%20driving.pdf) · 4 |
@@ -23,13 +23,13 @@
 | 2025-2 · Inference-time scaling | 概念插画 / Concept illustration | 概念：reasoning |
 | 2025-3 · Robot skill learning | 报告原图 / Figure from report | [报告或出版社](../../../2025doc/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8A%80%E8%83%BD%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95.pdf) · 17 · GIF 来源：17, 45, 81 |
 | 2025-4 · OS2ATC keynote | 报告原图 / Figure from report | [报告或出版社](../../../2025doc/OS2ATC_2025_3_25_%E9%BB%84%E6%B5%B4.pdf) · 35 |
-| 2025-5 · Robot training data | 概念插画 / Concept illustration | 概念：data |
+| 2025-5 · Robot training data | 用户提供原图 / Supplied figure | data.png（用户提供） |
 | 2025-6 · Open Atom · Changsha | 概念插画 / Concept illustration | 概念：data |
 | 2025-7 · Dorabot proposal | 报告原图 / Figure from report | [报告或出版社](../../../2025doc/Dorabot%20%E9%A1%B9%E7%9B%AE.pdf) · 3 |
 | 2025-8 · Dora-rs middleware | 概念插画 / Concept illustration | 概念：interfaces |
 | 2025-9 · Open Atom · Chongqing | 概念插画 / Concept illustration | 概念：collaboration |
 | 2025-10 · COSCon · Data platform | 报告原图 / Figure from report | [报告或出版社](../../../2025doc/coscon25-slides-YuHuang-embodiedAI-update.pdf) · 1 · GIF 来源：1, 8, 23 |
-| 2025-11 · MIPR embodied AI forum | 报告原图 / Figure from report | [报告或出版社](../../../2025doc/MIPR%202025%20EAI-YuHuang.pdf) · 7 |
+| 2025-11 · MIPR embodied AI forum | 用户提供原图 / Supplied figure | forum.png（用户提供） |
 | 2025-12 · Embodied AI book draft | 概念插画 / Concept illustration | 概念：books |
 | 2025-13 · LeRobot | 报告原图 / Figure from report | [报告或出版社](../../../2025doc/安装和使用%20SO101.pdf) · 5 · GIF 来源：5, 7, 5 |
 | 2025-14 · Moxin-VLM / VLA | 概念插画 / Concept illustration | 概念：moxin |
@@ -37,10 +37,10 @@
 | 2026-1.2 · Human action data | 报告原图 / Figure from report | [报告或出版社](../../../2026doc/%E4%BA%BA%E7%B1%BB%E5%8A%A8%E4%BD%9C%E6%95%B0%E6%8D%AE.pdf) · 6 · GIF 来源：6, 43, 34 |
 | 2026-1.3 · Physics + CV + LLM | 报告原图 / Figure from report | [报告或出版社](../../../2026doc/Physics%20%2BCV%20%2B%20LLM%205.pptx) · ppt/media/image3.png · GIF 来源：ppt/media/image3.png, ppt/media/image2.png, ppt/media/image7.png |
 | 2026-1.4 · Autonomous Driving Handbook | 出版社封面 / Publisher cover | [报告或出版社](https://link.springer.com/book/10.1007/978-981-95-3725-9) |
-| 2026-2.1 · M-Robots workshop | 概念插画 / Concept illustration | 概念：platform |
+| 2026-2.1 · M-Robots workshop | 用户提供原图 / Supplied figure | M-robots.png（用户提供） |
 | 2026-2.2 · EAH-WAM | 报告原图 / Figure from report | [报告或出版社](../../../2026doc/%E6%99%BA%E8%83%BD%E4%BD%93Harness%E5%92%8C%E5%85%B7%E8%BA%AB%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E7%A2%B0%E6%92%9E.pdf) · 1 |
 | 2026-2.3 · ENPIRE collaboration | 报告原图 / Figure from report | [报告或出版社](../../../2026doc/%E5%A4%8D%E7%8E%B0NV%E7%9A%84ENPIRE%E6%96%B9%E6%B3%95.docx) · word/media/image1.png |
-| 2026-2.4 · WAM harness proposal | 概念插画 / Concept illustration | 概念：world |
+| 2026-2.4 · WAM harness proposal | 用户提供原图 / Supplied figure | WAM-EAH.png（用户提供） |
 | 2026-2.5 · Embodied AI investment | 概念插画 / Concept illustration | 概念：industry |
 | 2026-2.6 · AI Agent Harness | 报告原图 / Figure from report | [报告或出版社](../../../2026doc/AI%20Agent%20Harness%201.pptx) · ppt/media/image14.png · GIF 来源：ppt/media/image14.png, ppt/media/image15.png, ppt/media/image12.png |
 | 2026-2.7 · Embodied Agentic Harness | 概念插画 / Concept illustration | 概念：embodied |

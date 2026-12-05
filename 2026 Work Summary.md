@@ -134,9 +134,9 @@
 ### 2.1 · Beijing 开放原子生态大会 M-robots OS Workshop PPT “基于M-Robots 的世界模型智能体Harness 框架”：
 
 
-<p align="center"><a href="2026doc/2026%E5%BC%80%E6%94%BE%E5%8E%9F%E5%AD%90%E7%94%9F%E6%80%81%E5%A4%A7%E4%BC%9A%20M-robots%20OS%20Workshop%20YHuang.pdf"><img src="assets/reports/visuals/2026-2.1.jpg" width="640" alt="M-Robots workshop — 概念插画 / Concept illustration" /></a></p>
+<p align="center"><a href="2026doc/2026%E5%BC%80%E6%94%BE%E5%8E%9F%E5%AD%90%E7%94%9F%E6%80%81%E5%A4%A7%E4%BC%9A%20M-robots%20OS%20Workshop%20YHuang.pdf"><img src="assets/reports/visuals/2026-2.1.png" width="900" alt="M-Robots workshop — 用户提供原图 / Supplied figure" /></a></p>
 
-<sub>概念插画 / Concept illustration</sub>
+<sub>用户提供原图 / Supplied figure</sub>
 
 - [2026开放原子生态大会 M-robots OS Workshop YHuang.pdf](2026doc/2026%E5%BC%80%E6%94%BE%E5%8E%9F%E5%AD%90%E7%94%9F%E6%80%81%E5%A4%A7%E4%BC%9A%20M-robots%20OS%20Workshop%20YHuang.pdf) 
 
@@ -179,9 +179,9 @@ Three Harness posters：1）智能体Harness和具身机器人的碰撞； 2）�
 ### 2.4 · Embodied Agent Harness work proposal “具身WAM的Harness智能体”：
 
 
-<p align="center"><a href="2026doc/%E5%85%B7%E8%BA%ABWAM%E7%9A%84Harness%E6%99%BA%E8%83%BD%E4%BD%93.docx"><img src="assets/reports/visuals/2026-2.4.jpg" width="640" alt="WAM harness proposal — 概念插画 / Concept illustration" /></a></p>
+<p align="center"><a href="2026doc/%E5%85%B7%E8%BA%ABWAM%E7%9A%84Harness%E6%99%BA%E8%83%BD%E4%BD%93.docx"><img src="assets/reports/visuals/2026-2.4.png" width="900" alt="WAM harness proposal — 用户提供原图 / Supplied figure" /></a></p>
 
-<sub>概念插画 / Concept illustration</sub>
+<sub>用户提供原图 / Supplied figure</sub>
 
 - [具身WAM的Harness智能体.docx](2026doc/%E5%85%B7%E8%BA%ABWAM%E7%9A%84Harness%E6%99%BA%E8%83%BD%E4%BD%93.docx) 
 

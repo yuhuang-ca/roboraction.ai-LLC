@@ -81,9 +81,9 @@ The autonomous driving investigations also examined end-to-end approaches, world
 ### 1. LLVM-AD, IEEE WACV’24 (Winter Conference on Applications of Computer Vision)
 
 
-<p align="center"><a href="2024doc/KeynoteSpeech-YuHuang-30mins.pdf"><img src="assets/reports/visuals/2024-1.jpg" width="640" alt="LLVM-AD keynote — 概念插画 / Concept illustration" /></a></p>
+<p align="center"><a href="2024doc/KeynoteSpeech-YuHuang-30mins.pdf"><img src="assets/reports/visuals/2024-1.png" width="900" alt="LLVM-AD keynote — 用户提供原图 / Supplied figure" /></a></p>
 
-<sub>概念插画 / Concept illustration</sub>
+<sub>用户提供原图 / Supplied figure</sub>
 
 - [Workshop website](https://llvm-ad.github.io/WACV_2024/)
 

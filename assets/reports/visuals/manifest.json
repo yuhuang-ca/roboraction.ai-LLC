@@ -2,12 +2,11 @@
   {
     "key": "2024-1",
     "label": "LLVM-AD keynote",
-    "kind": "概念插画 / Concept illustration",
-    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
-    "concept": "driving",
-    "poster": "assets/reports/visuals/2024-1.jpg",
+    "kind": "用户提供原图 / Supplied figure",
+    "credit": "workshop.png (supplied by the repository owner)",
+    "poster": "assets/reports/visuals/2024-1.png",
     "thumb": "assets/reports/visuals/2024-1-thumb.jpg",
-    "display": "assets/reports/visuals/2024-1.jpg",
+    "display": "assets/reports/visuals/2024-1.png",
     "frames": []
   },
   {
@@ -226,12 +225,11 @@
   {
     "key": "2025-5",
     "label": "Robot training data",
-    "kind": "概念插画 / Concept illustration",
-    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
-    "concept": "data",
-    "poster": "assets/reports/visuals/2025-5.jpg",
+    "kind": "用户提供原图 / Supplied figure",
+    "credit": "data.png (supplied by the repository owner)",
+    "poster": "assets/reports/visuals/2025-5.png",
     "thumb": "assets/reports/visuals/2025-5-thumb.jpg",
-    "display": "assets/reports/visuals/2025-5.jpg",
+    "display": "assets/reports/visuals/2025-5.png",
     "frames": []
   },
   {
@@ -296,12 +294,11 @@
   {
     "key": "2025-11",
     "label": "MIPR embodied AI forum",
-    "kind": "报告原图 / Figure from report",
-    "credit": "2025doc/MIPR%202025%20EAI-YuHuang.pdf",
-    "locator": 7,
-    "poster": "assets/reports/visuals/2025-11.jpg",
+    "kind": "用户提供原图 / Supplied figure",
+    "credit": "forum.png (supplied by the repository owner)",
+    "poster": "assets/reports/visuals/2025-11.png",
     "thumb": "assets/reports/visuals/2025-11-thumb.jpg",
-    "display": "assets/reports/visuals/2025-11.jpg",
+    "display": "assets/reports/visuals/2025-11.png",
     "frames": []
   },
   {
@@ -395,12 +392,11 @@
   {
     "key": "2026-2.1",
     "label": "M-Robots workshop",
-    "kind": "概念插画 / Concept illustration",
-    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
-    "concept": "platform",
-    "poster": "assets/reports/visuals/2026-2.1.jpg",
+    "kind": "用户提供原图 / Supplied figure",
+    "credit": "M-robots.png (supplied by the repository owner)",
+    "poster": "assets/reports/visuals/2026-2.1.png",
     "thumb": "assets/reports/visuals/2026-2.1-thumb.jpg",
-    "display": "assets/reports/visuals/2026-2.1.jpg",
+    "display": "assets/reports/visuals/2026-2.1.png",
     "frames": []
   },
   {
@@ -428,12 +424,11 @@
   {
     "key": "2026-2.4",
     "label": "WAM harness proposal",
-    "kind": "概念插画 / Concept illustration",
-    "credit": "AI-generated illustration based on the linked report topic; not an experimental result.",
-    "concept": "world",
-    "poster": "assets/reports/visuals/2026-2.4.jpg",
+    "kind": "用户提供原图 / Supplied figure",
+    "credit": "WAM-EAH.png (supplied by the repository owner)",
+    "poster": "assets/reports/visuals/2026-2.4.png",
     "thumb": "assets/reports/visuals/2026-2.4-thumb.jpg",
-    "display": "assets/reports/visuals/2026-2.4.jpg",
+    "display": "assets/reports/visuals/2026-2.4.png",
     "frames": []
   },
   {
