@@ -101,7 +101,7 @@
 ### 1.4 · English version of book "**Autonomous Driving Handbook**", Springer-Tsinghua, April, 2026
 
 
-<p align="center"><a href="https://link.springer.com/book/10.1007/978-981-95-3725-9"><img src="assets/reports/visuals/2026-1.4.jpg" width="280" alt="Autonomous Driving Handbook — 出版社封面 / Publisher cover" /></a></p>
+<p align="center"><a href="https://link.springer.com/book/10.1007/978-981-95-3725-9"><img src="assets/reports/visuals/2026-1.4.png" width="280" alt="Autonomous Driving Handbook — 出版社封面 / Publisher cover" /></a></p>
 
 <sub>出版社封面 / Publisher cover</sub>
 
