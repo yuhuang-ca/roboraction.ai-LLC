@@ -495,8 +495,8 @@ To be published in 2027
 
 - [English version](2026doc/Embodied_Intelligence_Theoretical_Paper_EN_Intuitive_Figures.pdf)
 - [Chinese version](2026doc/Embodied_Intelligence_Theoretical_Paper_CN_Intuitive_Figures.pdf)
-- [Slide PPT in Chinese](2026doc/Embodied_Intelligence_Paper_18min_CN.pdf)
-- [Slide PPT in English](2026doc/Embodied_Intelligence_Paper_18min_EN.pdf)
+- [Slide PPT in Chinese](2026doc/Embodied_Intelligence_Paper_18min_Intuitive_CN.pdf)
+- [Slide PPT in English](2026doc/Embodied_Intelligence_Paper_18min_Intuitive_EN.pdf)
 
 ---
 
