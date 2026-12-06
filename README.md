@@ -121,12 +121,11 @@ The publication portfolio also included Open-Source Multimodal Moxin Models with
 
 **里程碑概述**：围绕 4.1–4.5，将具身智能体接口、科研自动化、闭环学习与数学基础研究相衔接。成果包括 MCP/MHS 研究；结合系统 1/系统 2 与具身 Harness 闭环的 ADORA_2_MAX 化学自动研究中英文设计方案及项目演示稿；以及更新的 HarnessLoop 中英文项目计划与汇报材料，探讨利用物理引擎和高斯泼溅生成仿真数据，支持即时机器人训练。自动驾驶方向新增 World Scientific 书籍中的新兴技术综述章节；理论方向形成中英文论文及配套演示稿，研究物理约束下长时程任务执行、智能体驾驭与递归自我改进的数学基础。这些成果将应用规划、理论研究与技术传播连接起来，其中 ADORA 和 HarnessLoop 的交付内容为系统设计方案及项目计划。
 
-## 2027 · Annual report
+</details>
+
+## 2027 · Annual report 
 
 [查看完整报告 / Read the full report](2027%20Work%20Summary.md)
-
-
-</details>
 
 ---
 
