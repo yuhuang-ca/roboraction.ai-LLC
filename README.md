@@ -17,7 +17,7 @@ From autonomous driving and AI agents to embodied data infrastructure, agent har
 | **2024** | 自动驾驶 · LLM 与智能体 · 应用与数据 | [15 个工作条目 →](2024%20Work%20Summary.md) |
 | **2025** | 世界模型 · Dora-rs / LeRobot · 具身数据基础 | [14 个工作条目 →](2025%20Work%20Summary.md) |
 | **2026** | 数据与模型 · Harness / RSI · 科研自动化 · 综述、书稿与数学基础 | [Milestones 1–4 →](2026%20Work%20Summary.md) |
-| **2027** | To be continued ...... [Milestone 1-4 →] (2027%20Work%20Summary.md)
+| **2027** | To be continued ...... | [Milestone 1-4 →](2027%20Work%20Summary.md)
 
 > [!NOTE]
 > **2026** 中文书稿计划于 2027 年出版，详见年度报告。
