@@ -493,8 +493,8 @@ To be published in 2027
 
 **Note**: Mathematical Foundations of Long-Horizon Execution, Agentic Harness and Recursive Self-Improvement for Embodied AI under Physical Constraints
 
-- [English version](2026doc/Remember_Complete_Improve_paper.pdf)
-- [Chinese version](2026doc/Remember_Complete_Improve_paper_zh.pdf)
+- [English version](2026doc/Embodied_Intelligence_Theoretical_Paper_EN_Intuitive_Figures.pdf)
+- [Chinese version](2026doc/Embodied_Intelligence_Theoretical_Paper_CN_Intuitive_Figures.pdf)
 - [Slide PPT in Chinese](2026doc/Embodied_Intelligence_Paper_18min_CN.pdf)
 - [Slide PPT in English](2026doc/Embodied_Intelligence_Paper_18min_EN.pdf)
 
