@@ -1,6 +1,6 @@
 # Roboraction.AI · Research & Deliverables
 
-**2024—2026 工作报告 / Annual research reports**
+**2024—2027 工作报告 / Annual research reports**
 
 From autonomous driving and AI agents to embodied data infrastructure, agent harnesses and physical intelligence.
 
@@ -17,6 +17,7 @@ From autonomous driving and AI agents to embodied data infrastructure, agent har
 | **2024** | 自动驾驶 · LLM 与智能体 · 应用与数据 | [15 个工作条目 →](2024%20Work%20Summary.md) |
 | **2025** | 世界模型 · Dora-rs / LeRobot · 具身数据基础 | [14 个工作条目 →](2025%20Work%20Summary.md) |
 | **2026** | 数据与模型 · Harness / RSI · 科研自动化 · 综述、书稿与数学基础 | [Milestones 1–4 →](2026%20Work%20Summary.md) |
+| **2027** | to be continued ......
 
 > [!NOTE]
 > **2026** 中文书稿计划于 2027 年出版，详见年度报告。
@@ -119,6 +120,11 @@ The publication portfolio also included Open-Source Multimodal Moxin Models with
 **Milestone Summary:** Connected embodied agent interfaces, scientific automation, closed-loop learning, and mathematical foundations across items 4.1–4.5. Deliverables include MCP/MHS research; bilingual ADORA_2_MAX Chemistry AutoResearch designs and project presentations combining System 1/System 2 with an embodied harness loop; and updated bilingual HarnessLoop plans and briefings on physics-engine and Gaussian-splatting simulation data for on-the-fly robot training. The autonomous driving contribution adds a chapter reviewing emerging technologies in a World Scientific volume. A bilingual paper and accompanying presentations develop the mathematical foundations of long-horizon execution, agentic harnesses, and recursive self-improvement under physical constraints. Together, these outputs connect application planning with theoretical research and technical dissemination; the ADORA and HarnessLoop deliverables document proposed systems and project plans.
 
 **里程碑概述**：围绕 4.1–4.5，将具身智能体接口、科研自动化、闭环学习与数学基础研究相衔接。成果包括 MCP/MHS 研究；结合系统 1/系统 2 与具身 Harness 闭环的 ADORA_2_MAX 化学自动研究中英文设计方案及项目演示稿；以及更新的 HarnessLoop 中英文项目计划与汇报材料，探讨利用物理引擎和高斯泼溅生成仿真数据，支持即时机器人训练。自动驾驶方向新增 World Scientific 书籍中的新兴技术综述章节；理论方向形成中英文论文及配套演示稿，研究物理约束下长时程任务执行、智能体驾驭与递归自我改进的数学基础。这些成果将应用规划、理论研究与技术传播连接起来，其中 ADORA 和 HarnessLoop 的交付内容为系统设计方案及项目计划。
+
+## 2027 · Annual report
+
+[查看完整报告 / Read the full report](2027%20Work%20Summary.md)
+
 
 </details>
 
