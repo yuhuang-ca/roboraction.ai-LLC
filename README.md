@@ -4,7 +4,7 @@
 
 From autonomous driving and AI agents to embodied data infrastructure, agent harnesses and physical intelligence.
 
-**52 个工作条目 · 3 年研究脉络 · 图像导航 / Visual research portfolio**
+**52 个工作条目 · 4 年研究脉络 · 图像导航 / Visual research portfolio**
 
 ![从自动驾驶到具身智能：三年研究概念插画](assets/reports/visuals/journey.jpg)
 
