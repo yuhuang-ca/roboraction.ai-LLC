@@ -484,7 +484,7 @@ To be published in 2027
 
 <a id="work-4-5"></a>
 
-### 4.5 · “Research of Embodied AI with Harness and RSI: Mathematical Foundations“ 
+### 4.5 · Foundational Research of Embodied AI with Harness and RSI: Mathematical Foundations 
 
 
 <p align="center"><a href="2026doc/Remember_Complete_Improve_paper.pdf"><img src="assets/reports/visuals/2026-4.5.jpg" width="640" alt="Remember, Complete, Improve — 概念插画 / Concept illustration" /></a></p>
