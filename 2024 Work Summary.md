@@ -196,6 +196,8 @@ The autonomous driving investigations also examined end-to-end approaches, world
 
 [Paper · arXiv](https://arxiv.org/abs/2405.06643)
 
+知乎文章：[“AI智体的分级：从基于规则到基于LLM”](https://zhuanlan.zhihu.com/p/693964656)
+
 **相关工作**：
 
 - 知乎文章：["AI终端设备的自动化分级"](https://zhuanlan.zhihu.com/p/693978810)
