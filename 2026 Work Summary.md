@@ -480,6 +480,8 @@ To be published in 2027
 
 [Book · World Scientific](https://www.worldscientific.com/worldscibooks/10.1142/14904#t=aboutBook)
 
+<img src="assets/reports/visuals/2026-4.4.png" width="280" alt="Frontiers in Visual Computing, Deep Learning, and Multimedia">
+
 - [Chapter 12.pdf](2026doc/Chapter%2012%20Yu%20Huang%20et%20al.pdf)
 
 <a id="work-4-5"></a>
