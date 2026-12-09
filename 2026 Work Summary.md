@@ -473,7 +473,7 @@ To be published in 2027
 
 [Book · World Scientific](https://www.worldscientific.com/worldscibooks/10.1142/14904#t=aboutBook)
 
-<p align="center"> <img src="assets/reports/visuals/2026-4.4.png" width="400" alt="Frontiers in Visual Computing, Deep Learning, and Multimedia/"></p>
+<p align="center"> <img src="assets/reports/visuals/2026-4.4.png" width="280" alt="Frontiers in Visual Computing, Deep Learning, and Multimedia/"></p>
 
 [Chapter 12 “An Overview of Emerging Technologies of Autonomous Driving“](2026doc/Chapter%2012%20Yu%20Huang%20et%20al.pdf)
 
