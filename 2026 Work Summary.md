@@ -469,15 +469,19 @@ To be published in 2027
 
 <a id="work-4-4"></a>
 
-### 4.4 · “An Overview of Emerging Technologies of Autonomous Driving“，Chapter 12 in the Book "**Frontiers in Visual Computing, Deep Learning, and Multimedia - Gedenkschrift for Prof Thomas S Huang**", pp381-426, published by World Scientific Company, Oct. 2026. 
+### 4.4 · “An Overview of Emerging Technologies of Autonomous Driving“
 
-<p align="center"><a href="2026doc/Chapter%2012%20Yu%20Huang%20et%20al.pdf"><img src="assets/reports/visuals/2026-4.4.jpg" width="640" alt="Autonomous driving chapter — 概念插画 / Concept illustration" /></a></p>
+<p align="center"><img src="assets/reports/visuals/2026-4.4.jpg" width="640" alt="Autonomous driving chapter — 概念插画 / Concept illustration" /></p>
 
 <sub>概念插画 / Concept illustration</sub>
 
+**Note**: Chapter 12 in the Book "**Frontiers in Visual Computing, Deep Learning, and Multimedia - Gedenkschrift for Prof Thomas S Huang**", pp381-426, published by World Scientific Company, Oct. 2026. 
+
 [Book · World Scientific](https://www.worldscientific.com/worldscibooks/10.1142/14904#t=aboutBook)
 
-<img src="assets/reports/visuals/2026-4.4.png" width="320" alt="Frontiers in Visual Computing, Deep Learning, and Multimedia/">
+<p align="center"> <img src="assets/reports/visuals/2026-4.4.png" width="400" alt="Frontiers in Visual Computing, Deep Learning, and Multimedia/"></p>
+
+-[Chapter 12:](2026doc/Chapter%2012%20Yu%20Huang%20et%20al.pdf)
 
 <a id="work-4-5"></a>
 
