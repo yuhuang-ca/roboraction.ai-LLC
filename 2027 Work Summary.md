@@ -15,7 +15,7 @@
 
 ### 1.2 · Work Proposal. Building the Engineering Foundation: Nexus + GS (Gaussian Splatting)
 
-- [English version](2027doc/Building_the_Engineering_Foundation_Nexus_plus_GS_EN.pdf)
+- [English version](2027doc/Building_the_Engineering_Foundation_Nexus_plus_GS%20EN.pdf)
 - [Chinese version](2027doc/构建工程底座_Nexus_plus_GS_修订版.pdf)
 
 ### 1.3 · Research Paper. A Robotic Simulation Sandbox for Long-Horizon Manipulation: Gated Memory, Skill Evolution, and a Multiphysics Data Loop
