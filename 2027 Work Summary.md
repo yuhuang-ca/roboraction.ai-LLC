@@ -4,6 +4,10 @@
 
 ## Milestone 1 · 
 
+**Milestone Summary:** 
+
+**里程碑概述**：
+
 ### 1.1 ·  Survey. 3D Gaussian Splatting for Robotic Real-to-Sim: Methods, Evaluation, and Challenges
 
 - [English version](2027doc/)
