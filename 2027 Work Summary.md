@@ -66,6 +66,16 @@ The proposed sandbox separates three decisions: when execution ends, when to rec
 
 📄 [English PDF](2027doc/Robotic_Simulation_Sandbox_Academic_Revision_EN%20revised.pdf) · [中文 PDF](2027doc/机器人仿真沙箱_学术修订版_CH-%20revised.pdf)
 
+### 1.4 · 短距无线与边端AI推理标准调研报告
+
+[PDF](2027doc/短距无线与边端AI推理标准调研报告.pdf)
+
+### 1.5 · 星闪AIEP标准专题分析
+
+[PDF](2027doc/星闪AIEP标准专题分析.pdf)
+
+
+
 ---
 
 ## Milestone 2 · To be continued ...
