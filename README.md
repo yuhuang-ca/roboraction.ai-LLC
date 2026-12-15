@@ -4,7 +4,7 @@
 
 From autonomous driving and AI agents to embodied data infrastructure, agent harnesses and physical intelligence.
 
-**55 个工作条目 · 4 年研究脉络 · 图像导航 / Visual research portfolio**
+**57 个工作条目 · 4 年研究脉络 · 图像导航 / Visual research portfolio**
 
 ![从自动驾驶到具身智能：四年研究概念插画](assets/reports/visuals/journey.jpg)
 
@@ -17,7 +17,7 @@ From autonomous driving and AI agents to embodied data infrastructure, agent har
 | **2024** | 自动驾驶 · LLM 与智能体 · 应用与数据 | [15 个工作条目 →](2024%20Work%20Summary.md) |
 | **2025** | 世界模型 · Dora-rs / LeRobot · 具身数据基础 | [14 个工作条目 →](2025%20Work%20Summary.md) |
 | **2026** | 数据与模型 · Harness / RSI · 科研自动化 · 综述、书稿与数学基础 | [Milestones 1–4 →](2026%20Work%20Summary.md) |
-| **2027** | 3DGS 场景重建 · Nexus + GS 混合仿真 · 长时程操作 | [Milestone 1 →](2027%20Work%20Summary.md#milestone-1) |
+| **2027** | 3DGS 与机器人仿真 · 长时程操作 · 边端推理与星闪 AIEP | [Milestone 1 →](2027%20Work%20Summary.md#milestone-1) |
 
 > [!NOTE]
 > **2026** 中文书稿计划于 2027 年出版，详见年度报告。
@@ -127,9 +127,9 @@ The publication portfolio also included Open-Source Multimodal Moxin Models with
 
 [查看完整报告 / Read the full report](2027%20Work%20Summary.md)
 
-### [Milestone 1 · From Real-to-Sim to Long-Horizon Manipulation](2027%20Work%20Summary.md#milestone-1)
+### [Milestone 1 · Robotic Simulation, Long-Horizon Manipulation and Edge AI Standards](2027%20Work%20Summary.md#milestone-1)
 
-**从真实场景重建到机器人长时程操作**
+**机器人仿真、长时程操作与边端 AI 标准**
 
 <table>
 <tr>
@@ -139,14 +139,21 @@ The publication portfolio also included Open-Source Multimodal Moxin Models with
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="50%" align="center"><a href="2027%20Work%20Summary.md#work-1-4"><img src="assets/reports/visuals/2027-1.4.png" width="250" alt="终端与边缘节点按帧标识匹配推理结果并检查有效期" /></a><br/><a href="2027%20Work%20Summary.md#work-1-4"><b>1.4 · 📶 短距无线与边端 AI 推理标准</b></a></td>
+<td width="50%" align="center"><a href="2027%20Work%20Summary.md#work-1-5"><img src="assets/reports/visuals/2027-1.5.png" width="250" alt="回执丢失后重发同一指令，接收端避免重复执行" /></a><br/><a href="2027%20Work%20Summary.md#work-1-5"><b>1.5 · 📡 星闪 AIEP 专题分析</b></a></td>
+</tr>
+</table>
+
 <sub>概念示意图 / Concept diagrams · 点击图示查看对应工作。</sub>
 
 <details>
 <summary><b>Milestone summary · 中英文概述</b></summary>
 
-**Milestone Summary:** How can a robot tell whether it has completed a step and can safely move on? The 3DGS survey distinguishes visual reconstruction quality from evidence of accurate contact dynamics and policy transfer. The Nexus + GS proposal ties each rendered observation to the physical state and action that produced it. The sandbox paper uses precision insertion to illustrate how physical and visual checks can govern progress, while independent tests determine whether an updated skill is ready for reuse.
+**Milestone Summary:** When can a robot act on an observation? The 3DGS survey separates visual realism from evidence of accurate contact dynamics and policy transfer. The Nexus + GS proposal links rendered frames to physical states and actions. The sandbox paper uses precision insertion to illustrate how a robot can verify progress before moving on. Two standards studies extend this question across devices. They propose tests for matching inference results to observations, rejecting stale results and preventing duplicate actions when a command is retried.
 
-**里程碑概述**：机器人如何判断一步操作已经完成，可以继续下一步？3DGS 综述指出，画面逼真并不能证明接触动力学准确，也不能说明策略能迁移到真机。Nexus + GS 工程提案设计了状态、动作与图像逐帧对齐的数据生成方案。仿真沙箱论文以精密插装为例，提出结合物理条件与视觉证据验收任务进度，再通过独立测试判断更新后的技能能否发布复用。
+**里程碑概述**：机器人何时可以依据一次观测采取行动？3DGS 综述区分了视觉逼真度、接触动力学精度和策略迁移效果。Nexus + GS 提案将渲染图像与物理状态、动作逐帧对齐。仿真沙箱论文以精密插装为例，说明如何结合物理条件与视觉证据确认任务进度。短距无线调研和星闪 AIEP 专题分析进一步讨论跨设备推理，提出测试方法，验证结果能否匹配原始观测、过期结果能否被识别，以及重发指令会不会导致重复执行。
 
 </details>
 
