@@ -8,7 +8,7 @@
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="#work-1-1"><img src="assets/reports/visuals/2027-1.1.png" width="250" alt="多视角图像、3DGS 与场景几何" /></a><br/><a href="#work-1-1"><b>1.1 · 🔍 3DGS 综述</b></a></td>
+<td width="33%" align="center"><a href="#work-1-1"><img src="assets/reports/visuals/2027-1.1.png" width="250" alt="多视角图像、3DGS 与场景几何" /></a><br/><a href="#work-1-1"><b>1.1 · 🔍 3DGS Robot Real-2-Sim 综述</b></a></td>
 <td width="33%" align="center"><a href="#work-1-2"><img src="assets/reports/visuals/2027-1.2.svg" width="250" alt="Nexus 物理状态驱动网格与高斯渲染" /></a><br/><a href="#work-1-2"><b>1.2 · 🛠️ Nexus + GS 提案</b></a></td>
 <td width="33%" align="center"><a href="#work-1-3"><img src="assets/reports/visuals/2027-1.3.svg" width="250" alt="执行、验收、提交与技能复用" /></a><br/><a href="#work-1-3"><b>1.3 · 🤖 仿真沙箱论文</b></a></td>
 </tr>
