@@ -20,8 +20,8 @@
 
 ### 1.3 · Research Paper. A Robotic Simulation Sandbox for Long-Horizon Manipulation: Gated Memory, Skill Evolution, and a Multiphysics Data Loop
 
-- [English version](2027doc/Robotic_Simulation_Sandbox_Academic_Revision_EN revised.pdf)
-- [Chinese version](2027doc/机器人仿真沙箱_学术修订版_CH- revised.pdf)
+- [English version](2027doc/Robotic_Simulation_Sandbox_Academic_Revision_EN%20revised.pdf)
+- [Chinese version](2027doc/机器人仿真沙箱_学术修订版_CH-%20revised.pdf)
 
 ## Milestone 2 · To be continued ...
 
