@@ -69,7 +69,7 @@ Nexus computes motion, meshes provide collision geometry, and Gaussian splats re
 
 ### 1.3 · 🤖 Research Paper. A Robotic Simulation Sandbox for Long-Horizon Manipulation: Gated Memory, Skill Evolution, and a Multiphysics Data Loop
 
-[Paper - Research Square](https://www.researchsquare.com/article/rs-12112703/v1)
+[Paper · Research Square](https://www.researchsquare.com/article/rs-12112703/v1)
 
 The proposed sandbox separates three decisions: when execution ends, when to record progress and when to release a revised skill.
 
