@@ -475,6 +475,8 @@ To be published in 2027
 
 <p align="center"> <img src="assets/reports/visuals/2026-4.4.png" width="280" alt="Frontiers in Visual Computing, Deep Learning, and Multimedia/"></p>
 
+出版社封面 / Publisher cover
+
 [Chapter 12 “An Overview of Emerging Technologies of Autonomous Driving“](2026doc/Chapter%2012%20Yu%20Huang%20et%20al.pdf)
 
 <p align="center"><img src="assets/reports/visuals/2026-4.4.jpg" width="640" alt="Autonomous driving chapter — 概念插画 / Concept illustration" /></p>
