@@ -478,7 +478,7 @@ To be published in 2027
 [Chapter 12 “An Overview of Emerging Technologies of Autonomous Driving“](2026doc/Chapter%2012%20Yu%20Huang%20et%20al.pdf)
 
 <p align="center"><img src="assets/reports/visuals/2026-4.4.jpg" width="640" alt="Autonomous driving chapter — 概念插画 / Concept illustration" /></p>
-<sub>概念插画 / Concept illustration</sub>
+<sub>用户提供原图 / Supplied figure</sub>
 
 <a id="work-4-5"></a>
 
