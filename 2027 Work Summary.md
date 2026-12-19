@@ -101,7 +101,15 @@ The proposed sandbox separates three decisions: when execution ends, when to rec
 
 ---
 
-## Milestone 2 · To be continued ...
+## Milestone 2 · Provisional
+
+### 2.1 · Research Paper. DORA 1.x: Contract-Bounded Dataflow Middleware for Embodied AI：Architecture, Formal Semantics, and Source-Verified Evolution from v0.1 to v1.2
+
+[English PDF](2027doc/DORA_1x_Architecture_Formal_Semantics_EN_v6_final.pdf) · [中文 PDF](2027doc/DORA_1x_Architecture_Formal_Semantics_ZH_v6_final.pdf)
+
+### 2.2 · Research Paper. Mapping, Localization and Short-Segment Tracking in DORA-NAV：Bidirectional Ackermann Navigation on a Dataflow Runtime Under Steering Limits and Pose Noise
+
+[English PDF](2027doc/DORA_NAV_EN_v4.pdf) · [中文 PDF](2027doc/DORA_NAV_ZH_v4.pdf)
 
 ## Milestone 3 · To be continued ...
 
