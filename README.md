@@ -4,7 +4,7 @@
 
 From autonomous driving and AI agents to embodied data infrastructure, agent harnesses and physical intelligence.
 
-**57 个工作条目 · 4 年研究脉络 · 图像导航 / Visual research portfolio**
+**60 个工作条目 · 4 年研究脉络 · 图像导航 / Visual research portfolio**
 
 ![从自动驾驶到具身智能：四年研究概念插画](assets/reports/visuals/journey.jpg)
 
@@ -17,7 +17,7 @@ From autonomous driving and AI agents to embodied data infrastructure, agent har
 | **2024** | 自动驾驶 · LLM 与智能体 · 应用与数据 | [15 个工作条目 →](2024%20Work%20Summary.md) |
 | **2025** | 世界模型 · Dora-rs / LeRobot · 具身数据基础 | [14 个工作条目 →](2025%20Work%20Summary.md) |
 | **2026** | 数据与模型 · Harness / RSI · 科研自动化 · 综述、书稿与数学基础 | [Milestones 1–4 →](2026%20Work%20Summary.md) |
-| **2027** | 3DGS 与机器人仿真 · 长时程操作 · 边端推理与星闪 AIEP | [Milestone 1 →](2027%20Work%20Summary.md#milestone-1) |
+| **2027** | 机器人仿真与边端推理 · DORA 数据流、导航与机器人学习 | [8 个工作条目](2027%20Work%20Summary.md) · [M1](2027%20Work%20Summary.md#milestone-1) · [M2](2027%20Work%20Summary.md#milestone-2) |
 
 > [!NOTE]
 > **2026** 中文书稿计划于 2027 年出版，详见年度报告。
@@ -133,20 +133,20 @@ The publication portfolio also included Open-Source Multimodal Moxin Models with
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="2027%20Work%20Summary.md#work-1-1"><img src="assets/reports/visuals/2027-1.1.png" width="250" alt="多视角图像、3DGS 与场景几何" /></a><br/><a href="2027%20Work%20Summary.md#work-1-1"><b>1.1 · 🔍 3DGS Robot Real-2-Sim 综述</b></a></td>
-<td width="33%" align="center"><a href="2027%20Work%20Summary.md#work-1-2"><img src="assets/reports/visuals/2027-1.2.svg" width="250" alt="Nexus 物理状态驱动网格与高斯渲染" /></a><br/><a href="2027%20Work%20Summary.md#work-1-2"><b>1.2 · 🛠️ Nexus + GS 提案</b></a></td>
-<td width="33%" align="center"><a href="2027%20Work%20Summary.md#work-1-3"><img src="assets/reports/visuals/2027-1.3.svg" width="250" alt="执行、验收、提交与技能复用" /></a><br/><a href="2027%20Work%20Summary.md#work-1-3"><b>1.3 · 🤖 仿真沙箱论文</b></a></td>
+<td width="33%" align="center"><a href="2027%20Work%20Summary.md#work-1-1"><img src="assets/reports/visuals/2027-1.1-icon.svg" width="250" alt="相机采集与三维高斯重建" /><br/><b>1.1 · 3DGS 虚实重建</b></a></td>
+<td width="33%" align="center"><a href="2027%20Work%20Summary.md#work-1-2"><img src="assets/reports/visuals/2027-1.2-icon.svg" width="250" alt="碰撞网格与渲染外观对齐" /><br/><b>1.2 · Nexus + GS 仿真</b></a></td>
+<td width="33%" align="center"><a href="2027%20Work%20Summary.md#work-1-3"><img src="assets/reports/visuals/2027-1.3-icon.svg" width="250" alt="机械臂执行插装并验证进度" /><br/><b>1.3 · 长时程操作沙箱</b></a></td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="50%" align="center"><a href="2027%20Work%20Summary.md#work-1-4"><img src="assets/reports/visuals/2027-1.4.png" width="250" alt="终端与边缘节点按帧标识匹配推理结果并检查有效期" /></a><br/><a href="2027%20Work%20Summary.md#work-1-4"><b>1.4 · 📶 短距无线与边端 AI 推理标准</b></a></td>
-<td width="50%" align="center"><a href="2027%20Work%20Summary.md#work-1-5"><img src="assets/reports/visuals/2027-1.5.png" width="250" alt="回执丢失后重发同一指令，接收端避免重复执行" /></a><br/><a href="2027%20Work%20Summary.md#work-1-5"><b>1.5 · 📡 星闪 AIEP 专题分析</b></a></td>
+<td width="50%" align="center"><a href="2027%20Work%20Summary.md#work-1-4"><img src="assets/reports/visuals/2027-1.4-icon.svg" width="250" alt="智能眼镜与手机无线协作" /><br/><b>1.4 · 边端 AI 推理</b></a></td>
+<td width="50%" align="center"><a href="2027%20Work%20Summary.md#work-1-5"><img src="assets/reports/visuals/2027-1.5-icon.svg" width="250" alt="跨设备指令重试与执行确认" /><br/><b>1.5 · 星闪 AIEP</b></a></td>
 </tr>
 </table>
 
-<sub>概念示意图 / Concept diagrams · 点击图示查看对应工作。</sub>
+<sub>主题图标 / Topic icons · 点击图标查看对应工作。</sub>
 
 <details>
 <summary><b>Milestone summary · 中英文概述</b></summary>
@@ -154,6 +154,29 @@ The publication portfolio also included Open-Source Multimodal Moxin Models with
 **Milestone Summary:** When can a robot act on an observation? The 3DGS survey separates visual realism from evidence of accurate contact dynamics and policy transfer. The Nexus + GS proposal links rendered frames to physical states and actions. The sandbox paper uses precision insertion to illustrate how a robot can verify progress before moving on. Two standards studies extend this question across devices. They propose tests for matching inference results to observations, rejecting stale results and preventing duplicate actions when a command is retried.
 
 **里程碑概述**：机器人何时可以依据一次观测采取行动？3DGS 综述区分了视觉逼真度、接触动力学精度和策略迁移效果。Nexus + GS 提案将渲染图像与物理状态、动作逐帧对齐。仿真沙箱论文以精密插装为例，说明如何结合物理条件与视觉证据确认任务进度。短距无线调研和星闪 AIEP 专题分析进一步讨论跨设备推理，提出测试方法，验证结果能否匹配原始观测、过期结果能否被识别，以及重发指令会不会导致重复执行。
+
+</details>
+
+### [Milestone 2 · DORA, Robot Navigation and Learning (Provisional)](2027%20Work%20Summary.md#milestone-2)
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="2027%20Work%20Summary.md#work-2-1"><img src="assets/reports/visuals/2027-2.1-icon.svg" width="250" alt="数据流节点之间的契约检查" /><br/><b>2.1 · DORA 1.x 数据流</b></a></td>
+<td width="33%" align="center"><a href="2027%20Work%20Summary.md#work-2-2"><img src="assets/reports/visuals/2027-2.2-icon.svg" width="250" alt="车辆沿地图路径行驶" /><br/><b>2.2 · DORA-NAV 导航</b></a></td>
+<td width="33%" align="center"><a href="2027%20Work%20Summary.md#work-2-3"><img src="assets/reports/visuals/2027-2.3-icon.svg" width="250" alt="机器人学习工作台与回合记录" /><br/><b>2.3 · DoRobot Studio</b></a></td>
+</tr>
+</table>
+
+<details>
+<summary><b>Milestone summary · 中英文概述</b></summary>
+
+**Milestone Summary**
+
+The three papers examine how robots use data as it moves through a system. DORA 1.x defines contracts between dataflow nodes. DORA-NAV studies how steering limits and pose noise affect short forward and reverse maneuvers. DoRobot Studio asks how to preserve timing, actuation limits and complete episode records for robot learning.
+
+**里程碑概述**
+
+三篇论文分别研究数据如何传递、如何用于车辆控制，以及如何记录为训练样本。DORA 1.x 从节点间的数据契约出发，梳理中间件的架构与版本演进。DORA-NAV 研究转向限制和位姿噪声如何影响车辆前进与倒车时的短段跟踪。DoRobot Studio 则讨论如何对齐观测与动作的时间、限定执行范围，并保留完整的学习回合。
 
 </details>
 
