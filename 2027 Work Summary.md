@@ -113,7 +113,7 @@ The proposed sandbox separates three decisions: when execution ends, when to rec
 
 ### 2.3 · Research Paper. “DoRobot Studio：Formalizing Temporal Semantics, Actuation Envelopes, and Episode Integrity in a Dataflow Robot-Learning Workbench”
 
-[English PDF](2027doc/DoRobot_Studio_EN_v3.pdf) · [中文 PDF](2027doc/DoRobot_Studio_ZH_v3.pdf)
+[English PDF](2027doc/DoRobot_Studio_EN_v5.pdf) · [中文 PDF](2027doc/DoRobot_Studio_ZH_v5.pdf)
 
 
 ## Milestone 3 · To be continued ...
