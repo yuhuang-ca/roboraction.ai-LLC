@@ -176,7 +176,7 @@ The three papers examine how robots use data as it moves through a system. DORA 
 
 论文将时序、动作执行边界和回合完整性纳入同一机器人学习工作台，讨论如何记录可供训练使用的观测与动作。
 
-[English PDF](2027doc/DoRobot_Studio_EN_v5.pdf) · [中文 PDF](2027doc/DoRobot_Studio_ZH_v5.pdf)
+[English PDF](2027doc/DoRobot_Studio_EN_v6.pdf) · [中文 PDF](2027doc/DoRobot_Studio_ZH_v6.pdf)
 
 
 ## Milestone 3 · To be continued ...
