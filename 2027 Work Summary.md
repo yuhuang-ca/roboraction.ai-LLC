@@ -178,6 +178,9 @@ The three papers examine how robots use data as it moves through a system. DORA 
 
 [English PDF](2027doc/DoRobot_Studio_EN_v6.pdf) · [中文 PDF](2027doc/DoRobot_Studio_ZH_v6.pdf)
 
+### 2.4 · Research Paper. “Octos as an Agent Runtime: Ordered Traces, Context Budgets, and Conditional Guarantees”
+
+### 2.5 · Research Paper. “AISLE Studio From Language Instructions to Auditable Robot Trials”
 
 ## Milestone 3 · To be continued ...
 
