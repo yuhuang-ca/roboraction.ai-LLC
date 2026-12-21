@@ -2,7 +2,7 @@
 
 [首页 / Home](README.md) · [2024](2024%20Work%20Summary.md) · [2025](2025%20Work%20Summary.md) · [2026](2026%20Work%20Summary.md) · [2027](2027%20Work%20Summary.md)
 
-> Robotic Real-to-Sim · Hybrid simulation · Long-horizon manipulation · Edge inference · NearLink AIEP · DORA · Robot navigation and learning
+> 10 项工作 · [机器人仿真与边端推理](#milestone-1) · [机器人数据流与可审计试验](#milestone-2)
 
 ## Visual overview · 图像概览
 
@@ -10,30 +10,37 @@
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="#work-1-1"><img src="assets/reports/visuals/2027-1.1-icon.svg" width="250" alt="相机采集与三维高斯重建" /><br/><b>1.1 · 3DGS 虚实重建</b></a></td>
-<td width="33%" align="center"><a href="#work-1-2"><img src="assets/reports/visuals/2027-1.2-icon.svg" width="250" alt="碰撞网格与渲染外观对齐" /><br/><b>1.2 · Nexus + GS 仿真</b></a></td>
-<td width="33%" align="center"><a href="#work-1-3"><img src="assets/reports/visuals/2027-1.3-icon.svg" width="250" alt="机械臂执行插装并验证进度" /><br/><b>1.3 · 长时程操作沙箱</b></a></td>
+<td width="33%" align="center"><a href="#work-1-1"><img src="assets/reports/visuals/2027-1.1-scene.jpg" width="250" alt="机器人用多台相机重建飞机模型" /><br/><b>1.1 · 3DGS 虚实重建</b></a></td>
+<td width="33%" align="center"><a href="#work-1-2"><img src="assets/reports/visuals/2027-1.2-scene.jpg" width="250" alt="机器人对照茶壶的实体与碰撞网格" /><br/><b>1.2 · Nexus + GS 仿真</b></a></td>
+<td width="33%" align="center"><a href="#work-1-3"><img src="assets/reports/visuals/2027-1.3-scene.jpg" width="250" alt="夹爪将金属销对准插孔" /><br/><b>1.3 · 长时程操作沙箱</b></a></td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="50%" align="center"><a href="#work-1-4"><img src="assets/reports/visuals/2027-1.4-icon.svg" width="250" alt="智能眼镜与手机无线协作" /><br/><b>1.4 · 边端 AI 推理</b></a></td>
-<td width="50%" align="center"><a href="#work-1-5"><img src="assets/reports/visuals/2027-1.5-icon.svg" width="250" alt="跨设备指令重试与执行确认" /><br/><b>1.5 · 星闪 AIEP</b></a></td>
+<td width="50%" align="center"><a href="#work-1-4"><img src="assets/reports/visuals/2027-1.4-scene.jpg" width="250" alt="智能眼镜与手机匹配同一画面" /><br/><b>1.4 · 边端 AI 推理</b></a></td>
+<td width="50%" align="center"><a href="#work-1-5"><img src="assets/reports/visuals/2027-1.5-scene.jpg" width="250" alt="两台机器人传递数据并拦截重复指令" /><br/><b>1.5 · 星闪 AIEP</b></a></td>
 </tr>
 </table>
 
-### [Milestone 2 · 数据流、导航与机器人学习（暂定）](#milestone-2)
+### [Milestone 2 · 机器人数据流、智能体运行时与可审计试验（暂定）](#milestone-2)
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="#work-2-1"><img src="assets/reports/visuals/2027-2.1-icon.svg" width="250" alt="数据流节点之间的契约检查" /><br/><b>2.1 · DORA 1.x 数据流</b></a></td>
-<td width="33%" align="center"><a href="#work-2-2"><img src="assets/reports/visuals/2027-2.2-icon.svg" width="250" alt="车辆沿地图路径行驶" /><br/><b>2.2 · DORA-NAV 导航</b></a></td>
-<td width="33%" align="center"><a href="#work-2-3"><img src="assets/reports/visuals/2027-2.3-icon.svg" width="250" alt="机器人学习工作台与回合记录" /><br/><b>2.3 · DoRobot Studio</b></a></td>
+<td width="33%" align="center"><a href="#work-2-1"><img src="assets/reports/visuals/2027-2.1-scene.jpg" width="250" alt="数据从传感器流向处理器和夹爪" /><br/><b>2.1 · DORA 1.x 数据流</b></a></td>
+<td width="33%" align="center"><a href="#work-2-2"><img src="assets/reports/visuals/2027-2.2-scene.jpg" width="250" alt="小车沿弯曲路线绕过路锥" /><br/><b>2.2 · DORA-NAV 导航</b></a></td>
+<td width="33%" align="center"><a href="#work-2-3"><img src="assets/reports/visuals/2027-2.3-scene.jpg" width="250" alt="摄像机记录机械臂堆叠积木的过程" /><br/><b>2.3 · DoRobot Studio</b></a></td>
 </tr>
 </table>
 
-<sub>主题图标 / Topic icons · 点击图标查看对应工作。</sub>
+<table>
+<tr>
+<td width="50%" align="center"><a href="#work-2-4"><img src="assets/reports/visuals/2027-2.4-scene.jpg" width="250" alt="机械章鱼将有序的记忆块放入有限的槽位" /><br/><b>2.4 · Octos 智能体运行时</b></a></td>
+<td width="50%" align="center"><a href="#work-2-5"><img src="assets/reports/visuals/2027-2.5-scene.jpg" width="250" alt="研究员发出指令，摄像机记录机器人放置杯子的过程" /><br/><b>2.5 · AISLE Studio</b></a></td>
+</tr>
+</table>
+
+<sub>AI 生成的概念插画 / AI-generated illustrations · 点击插画查看对应工作。</sub>
 
 ## At a glance · 工作概览
 
@@ -47,6 +54,8 @@
 | [2.1 · DORA 1.x](#work-2-1) | 如何用数据契约约束节点之间的交互？ |
 | [2.2 · DORA-NAV](#work-2-2) | 转向受限、位姿有噪声时，车辆如何双向跟踪短路径？ |
 | [2.3 · DoRobot Studio](#work-2-3) | 如何对齐观测与动作，并验证学习回合的完整性？ |
+| [2.4 · Octos](#work-2-4) | 上下文容量有限时，哪些执行记录需要按顺序保留？ |
+| [2.5 · AISLE Studio](#work-2-5) | 如何从试验记录追溯语言指令和机器人实际执行的动作？ |
 
 ---
 
@@ -64,7 +73,7 @@
 
 ### 1.1 · 🔍 Survey. 3D Gaussian Splatting for Robotic Real-to-Sim: Methods, Evaluation, and Challenges
 
-<p align="center"><a href="assets/reports/visuals/2027-1.1.png"><img src="assets/reports/visuals/2027-1.1-icon.svg" width="320" alt="相机采集与三维高斯重建" /></a></p>
+<p align="center"><a href="2027doc/3DGS_Real2Sim_English_Survey_Enhanced.pdf"><img src="assets/reports/visuals/2027-1.1-scene.jpg" width="620" alt="机器人用多台相机重建飞机模型" /></a></p>
 
 [查看原示意图 / View diagram](assets/reports/visuals/2027-1.1.png)
 
@@ -80,7 +89,7 @@ The survey compares how 3DGS methods represent appearance, contact geometry and 
 
 ### 1.2 · 🛠️ Work Proposal. Building the Engineering Foundation: Nexus + GS (Gaussian Splatting)
 
-<p align="center"><a href="assets/reports/visuals/2027-1.2.svg"><img src="assets/reports/visuals/2027-1.2-icon.svg" width="320" alt="碰撞网格与渲染外观对齐" /></a></p>
+<p align="center"><a href="2027doc/Building_the_Engineering_Foundation_Nexus_plus_GS_EN.pdf"><img src="assets/reports/visuals/2027-1.2-scene.jpg" width="620" alt="机器人对照茶壶的实体与碰撞网格" /></a></p>
 
 [查看原示意图 / View diagram](assets/reports/visuals/2027-1.2.svg)
 
@@ -94,7 +103,7 @@ Nexus computes motion, meshes provide collision geometry, and Gaussian splats re
 
 ### 1.3 · 🤖 Research Paper. A Robotic Simulation Sandbox for Long-Horizon Manipulation: Gated Memory, Skill Evolution, and a Multiphysics Data Loop
 
-<p align="center"><a href="assets/reports/visuals/2027-1.3.svg"><img src="assets/reports/visuals/2027-1.3-icon.svg" width="320" alt="机械臂执行插装并验证进度" /></a></p>
+<p align="center"><a href="2027doc/Robotic_Simulation_Sandbox_Academic_Revision_EN%20revised.pdf"><img src="assets/reports/visuals/2027-1.3-scene.jpg" width="620" alt="夹爪将金属销对准插孔" /></a></p>
 
 [查看原示意图 / View diagram](assets/reports/visuals/2027-1.3.svg)
 
@@ -110,7 +119,7 @@ The proposed sandbox separates three decisions: when execution ends, when to rec
 
 ### 1.4 · 📶 短距无线与边端AI推理标准调研报告
 
-<p align="center"><a href="assets/reports/visuals/2027-1.4.png"><img src="assets/reports/visuals/2027-1.4-icon.svg" width="320" alt="智能眼镜与手机无线协作" /></a></p>
+<p align="center"><a href="2027doc/短距无线与边端AI推理标准调研报告.pdf"><img src="assets/reports/visuals/2027-1.4-scene.jpg" width="620" alt="智能眼镜与手机匹配同一画面" /></a></p>
 
 [查看原示意图 / View diagram](assets/reports/visuals/2027-1.4.png)
 
@@ -124,7 +133,7 @@ The proposed sandbox separates three decisions: when execution ends, when to rec
 
 ### 1.5 · 📡 星闪AIEP标准专题分析
 
-<p align="center"><a href="assets/reports/visuals/2027-1.5.png"><img src="assets/reports/visuals/2027-1.5-icon.svg" width="320" alt="跨设备指令重试与执行确认" /></a></p>
+<p align="center"><a href="2027doc/星闪AIEP标准专题分析.pdf"><img src="assets/reports/visuals/2027-1.5-scene.jpg" width="620" alt="两台机器人传递数据并拦截重复指令" /></a></p>
 
 [查看原示意图 / View diagram](assets/reports/visuals/2027-1.5.png)
 
@@ -138,21 +147,25 @@ The proposed sandbox separates three decisions: when execution ends, when to rec
 
 <a id="milestone-2"></a>
 
-## Milestone 2 · DORA, Robot Navigation and Learning (Provisional)
+## Milestone 2 · Robot Dataflow, Agent Runtimes and Auditable Trials (Provisional)
+
+**机器人数据流、智能体运行时与可审计试验（暂定）**
 
 **Milestone Summary**
 
-The three papers examine how robots use data as it moves through a system. DORA 1.x defines contracts between dataflow nodes. DORA-NAV studies how steering limits and pose noise affect short forward and reverse maneuvers. DoRobot Studio asks how to preserve timing, actuation limits and complete episode records for robot learning.
+How can a researcher trace a robot’s actions back to the instruction it received? DORA 1.x describes the contracts between dataflow nodes. DORA-NAV examines how a vehicle follows a path under steering limits and pose noise. DoRobot Studio connects the timing of observations and actions to the integrity of a recorded episode. Octos examines what an agent can retain within a limited context budget, while AISLE Studio follows a language instruction through to a robot trial that others can audit.
 
 **里程碑概述**
 
-三篇论文分别研究数据如何传递、如何用于车辆控制，以及如何记录为训练样本。DORA 1.x 从节点间的数据契约出发，梳理中间件的架构与版本演进。DORA-NAV 研究转向限制和位姿噪声如何影响车辆前进与倒车时的短段跟踪。DoRobot Studio 则讨论如何对齐观测与动作的时间、限定执行范围，并保留完整的学习回合。
+给机器人一句指令，事后如何查清它看到了什么、做了什么？DORA 1.x 从数据流节点之间的契约入手，DORA-NAV 则以车辆前进和倒车为例，研究转向限制与定位误差对路径跟踪的影响。DoRobot Studio 讨论怎样记录观测和动作的时序、执行边界与完整回合。Octos 关注上下文容量有限时如何保留有序的执行记录，AISLE Studio 进一步把语言指令与机器人试验记录关联起来，方便事后核查。
 
 <a id="work-2-1"></a>
 
 ### 2.1 · Research Paper. “DORA 1.x: Contract-Bounded Dataflow Middleware for Embodied AI：Architecture, Formal Semantics, and Source-Verified Evolution from v0.1 to v1.2”
 
-<p align="center"><a href="2027doc/DORA_1x_Architecture_Formal_Semantics_EN_v6_final.pdf"><img src="assets/reports/visuals/2027-2.1-icon.svg" width="320" alt="数据流节点之间的契约检查" /></a></p>
+<p align="center"><a href="2027doc/DORA_1x_Architecture_Formal_Semantics_EN_v6_final.pdf"><img src="assets/reports/visuals/2027-2.1-scene.jpg" width="620" alt="数据从传感器流向处理器和夹爪" /></a></p>
+
+The paper traces DORA’s source code from v0.1 to v1.2 and formalizes the contracts that govern data exchange between nodes.
 
 论文从 v0.1 到 v1.2 的源代码演进出发，分析 DORA 1.x 数据流架构及节点间契约的形式语义。
 
@@ -162,7 +175,9 @@ The three papers examine how robots use data as it moves through a system. DORA 
 
 ### 2.2 · Research Paper. “Mapping, Localization and Short-Segment Tracking in DORA-NAV：Bidirectional Ackermann Navigation on a Dataflow Runtime Under Steering Limits and Pose Noise”
 
-<p align="center"><a href="2027doc/DORA_NAV_EN_v4.pdf"><img src="assets/reports/visuals/2027-2.2-icon.svg" width="320" alt="车辆沿地图路径行驶" /></a></p>
+<p align="center"><a href="2027doc/DORA_NAV_EN_v4.pdf"><img src="assets/reports/visuals/2027-2.2-scene.jpg" width="620" alt="小车沿弯曲路线绕过路锥" /></a></p>
+
+The study examines mapping, localization and short forward and reverse maneuvers for an Ackermann-steered vehicle under steering limits and pose noise.
 
 论文研究阿克曼转向车辆的建图、定位与双向短段跟踪，关注转向限制和位姿噪声对导航的影响。
 
@@ -172,17 +187,35 @@ The three papers examine how robots use data as it moves through a system. DORA 
 
 ### 2.3 · Research Paper. “DoRobot Studio：Formalizing Temporal Semantics, Actuation Envelopes, and Episode Integrity in a Dataflow Robot-Learning Workbench”
 
-<p align="center"><a href="2027doc/DoRobot_Studio_EN_v5.pdf"><img src="assets/reports/visuals/2027-2.3-icon.svg" width="320" alt="机器人学习工作台与回合记录" /></a></p>
+<p align="center"><a href="2027doc/DoRobot_Studio_EN_v6.pdf"><img src="assets/reports/visuals/2027-2.3-scene.jpg" width="620" alt="摄像机记录机械臂堆叠积木的过程" /></a></p>
+
+The workbench links observations to actions in time, defines actuation limits and checks whether a recorded learning episode is complete.
 
 论文将时序、动作执行边界和回合完整性纳入同一机器人学习工作台，讨论如何记录可供训练使用的观测与动作。
 
 [English PDF](2027doc/DoRobot_Studio_EN_v6.pdf) · [中文 PDF](2027doc/DoRobot_Studio_ZH_v6.pdf)
 
+<a id="work-2-4"></a>
+
 ### 2.4 · Research Paper. “Octos as an Agent Runtime: Ordered Traces, Context Budgets, and Conditional Guarantees”
+
+<p align="center"><a href="2027doc/Octos_Revision_EN.pdf"><img src="assets/reports/visuals/2027-2.4-scene.jpg" width="620" alt="机械章鱼将有序的记忆块放入有限的槽位" /></a></p>
+
+Octos examines how an agent runtime orders events, manages a finite context budget and states the conditions under which its guarantees hold.
+
+论文讨论 Octos 如何按顺序记录智能体运行事件、分配有限的上下文空间，并说明运行时提供的各项保证在什么条件下成立。
 
 [English PDF](2027doc/Octos_Revision_EN.pdf) · [中文 PDF](2027doc/Octos_Revision_ZH.pdf)
 
+<a id="work-2-5"></a>
+
 ### 2.5 · Research Paper. “AISLE Studio From Language Instructions to Auditable Robot Trials”
+
+<p align="center"><a href="2027doc/AISLE_Studio_EN_v2.pdf"><img src="assets/reports/visuals/2027-2.5-scene.jpg" width="620" alt="研究员发出指令，摄像机记录机器人放置杯子的过程" /></a></p>
+
+AISLE Studio connects a language instruction to the resulting robot trial so reviewers can compare the requested task with the recorded actions.
+
+论文研究如何将自然语言指令与机器人试验记录关联起来，让复核者能够对照任务要求，检查机器人实际执行的动作。
 
 [English PDF](2027doc/AISLE_Studio_EN_v2.pdf) · [中文 PDF](2027doc/AISLE_Studio_ZH_v2.pdf)
 
