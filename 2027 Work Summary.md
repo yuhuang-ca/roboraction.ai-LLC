@@ -159,7 +159,7 @@ The paper traces DORA’s source code from v0.1 to v1.2 and formalizes the contr
 
 论文从 v0.1 到 v1.2 的源代码演进出发，分析 DORA 1.x 数据流架构及节点间契约的形式语义。
 
-[English PDF]() · [中文 PDF]()
+[English PDF](2027doc/DORA_1x_EN_v7.pdf) · [中文 PDF](2027doc/DORA_1x_ZH_v7.pdf)
 
 <a id="work-2-2"></a>
 
