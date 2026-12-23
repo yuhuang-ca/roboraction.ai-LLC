@@ -201,6 +201,8 @@ The workbench links observations to actions in time, defines actuation limits an
 
 <p align="center"><a href="2027doc/Octos_Revision_EN.pdf"><img src="assets/reports/visuals/2027-2.4-scene.jpg" width="620" alt="机械章鱼将有序的记忆块放入有限的槽位" /></a></p>
 
+[Paper · Research Square](https://www.researchsquare.com/article/rs-12197830/v1)
+
 Octos examines how an agent runtime orders events, manages a finite context budget and states the conditions under which its guarantees hold.
 
 论文讨论 Octos 如何按顺序记录智能体运行事件、分配有限的上下文空间，并说明运行时提供的各项保证在什么条件下成立。
