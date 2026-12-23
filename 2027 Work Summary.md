@@ -179,6 +179,8 @@ The study examines mapping, localization and short forward and reverse maneuvers
 
 <p align="center"><a href="2027doc/DoRobot_Studio_EN_v6.pdf"><img src="assets/reports/visuals/2027-2.3-scene.jpg" width="620" alt="摄像机记录机械臂堆叠积木的过程" /></a></p>
 
+[Paper · engrXiv](https://engrxiv.org/preprint/view/9160)
+
 The workbench links observations to actions in time, defines actuation limits and checks whether a recorded learning episode is complete.
 
 论文将时序、动作执行边界和回合完整性纳入同一机器人学习工作台，讨论如何记录可供训练使用的观测与动作。
