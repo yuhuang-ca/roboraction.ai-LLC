@@ -167,6 +167,8 @@ The paper traces DORA’s source code from v0.1 to v1.2 and formalizes the contr
 
 <p align="center"><a href="2027doc/DORA_NAV_EN_v4.pdf"><img src="assets/reports/visuals/2027-2.2-scene.jpg" width="620" alt="小车沿弯曲路线绕过路锥" /></a></p>
 
+[Paper · preprint.org](https://www.preprints.org/manuscript/202612.2500)
+
 The study examines mapping, localization and short forward and reverse maneuvers for an Ackermann-steered vehicle under steering limits and pose noise.
 
 论文研究阿克曼转向车辆的建图、定位与双向短段跟踪，关注转向限制和位姿噪声对导航的影响。
