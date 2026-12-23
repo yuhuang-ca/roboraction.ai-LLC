@@ -75,8 +75,6 @@
 
 <p align="center"><a href="2027doc/3DGS_Real2Sim_English_Survey_Enhanced.pdf"><img src="assets/reports/visuals/2027-1.1-scene.jpg" width="620" alt="机器人用多台相机重建飞机模型" /></a></p>
 
-[查看原示意图 / View diagram](assets/reports/visuals/2027-1.1.png)
-
 [Paper · EngrXiv ](https://engrxiv.org/preprint/view/9111/version/11652)
 
 The survey compares how 3DGS methods represent appearance, contact geometry and dynamics, and asks what evidence each evaluation supports.
@@ -91,8 +89,6 @@ The survey compares how 3DGS methods represent appearance, contact geometry and 
 
 <p align="center"><a href="2027doc/Building_the_Engineering_Foundation_Nexus_plus_GS_EN.pdf"><img src="assets/reports/visuals/2027-1.2-scene.jpg" width="620" alt="机器人对照茶壶的实体与碰撞网格" /></a></p>
 
-[查看原示意图 / View diagram](assets/reports/visuals/2027-1.2.svg)
-
 Nexus computes motion, meshes provide collision geometry, and Gaussian splats reproduce appearance. Shared identifiers link each frame to its simulation state and asset version.
 
 方案由 Nexus 计算运动，网格提供碰撞几何，高斯泼溅还原场景外观。统一标识让每帧图像都能追溯到对应的物理状态与资产版本。
@@ -104,8 +100,6 @@ Nexus computes motion, meshes provide collision geometry, and Gaussian splats re
 ### 1.3 · 🤖 Research Paper. A Robotic Simulation Sandbox for Long-Horizon Manipulation: Gated Memory, Skill Evolution, and a Multiphysics Data Loop
 
 <p align="center"><a href="2027doc/Robotic_Simulation_Sandbox_Academic_Revision_EN%20revised.pdf"><img src="assets/reports/visuals/2027-1.3-scene.jpg" width="620" alt="夹爪将金属销对准插孔" /></a></p>
-
-[查看原示意图 / View diagram](assets/reports/visuals/2027-1.3.svg)
 
 [Paper · Research Square](https://www.researchsquare.com/article/rs-12112703/v1)
 
@@ -121,8 +115,6 @@ The proposed sandbox separates three decisions: when execution ends, when to rec
 
 <p align="center"><a href="2027doc/短距无线与边端AI推理标准调研报告.pdf"><img src="assets/reports/visuals/2027-1.4-scene.jpg" width="620" alt="智能眼镜与手机匹配同一画面" /></a></p>
 
-[查看原示意图 / View diagram](assets/reports/visuals/2027-1.4.png)
-
 **Short-Range Wireless and Edge AI Inference Standards** · The survey uses smart glasses that send a question over Bluetooth and an image over Wi-Fi to show how a phone can pair the question with the wrong frame. It proposes tests for out-of-order messages, expired results and retries.
 
 智能眼镜通过蓝牙发送问题、通过 Wi-Fi 上传图像，手机可能误用上一帧作答。报告建议用任务标识关联问题、观测与推理结果，并通过乱序、过期和重发测试验证不同实现的处理是否一致。
@@ -134,8 +126,6 @@ The proposed sandbox separates three decisions: when execution ends, when to rec
 ### 1.5 · 📡 星闪AIEP标准专题分析
 
 <p align="center"><a href="2027doc/星闪AIEP标准专题分析.pdf"><img src="assets/reports/visuals/2027-1.5-scene.jpg" width="620" alt="两台机器人传递数据并拦截重复指令" /></a></p>
-
-[查看原示意图 / View diagram](assets/reports/visuals/2027-1.5.png)
 
 **NearLink AIEP Standards Analysis** · The report proposes interoperability tests between two independent implementations. Can compact messages preserve task identifiers, can the receiver align multiple observations, and can it recognize a retried command after a lost acknowledgment?
 
