@@ -209,6 +209,8 @@ Octos examines how an agent runtime orders events, manages a finite context budg
 
 <p align="center"><a href="2027doc/AISLE_Studio_EN_v2.pdf"><img src="assets/reports/visuals/2027-2.5-scene.jpg" width="620" alt="研究员发出指令，摄像机记录机器人放置杯子的过程" /></a></p>
 
+[Paper · Research Square](https://www.researchsquare.com/article/rs-12228726/v1)
+
 AISLE Studio connects a language instruction to the resulting robot trial so reviewers can compare the requested task with the recorded actions.
 
 论文研究如何将自然语言指令与机器人试验记录关联起来，让复核者能够对照任务要求，检查机器人实际执行的动作。
