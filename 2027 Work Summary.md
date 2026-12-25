@@ -155,6 +155,8 @@ How can a researcher trace a robot’s actions back to the instruction it receiv
 
 <p align="center"><a href="2027doc/DORA_1x_Architecture_Formal_Semantics_EN_v6_final.pdf"><img src="assets/reports/visuals/2027-2.1-scene.jpg" width="620" alt="数据从传感器流向处理器和夹爪" /></a></p>
 
+[Paper · preprint.org](https://www.preprints.org/manuscript/202612.2805)
+
 The paper traces DORA’s source code from v0.1 to v1.2 and formalizes the contracts that govern data exchange between nodes.
 
 论文从 v0.1 到 v1.2 的源代码演进出发，分析 DORA 1.x 数据流架构及节点间契约的形式语义。
