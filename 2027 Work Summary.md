@@ -159,6 +159,8 @@ How can a researcher trace a robot’s actions back to the instruction it receiv
 
 The paper traces DORA’s source code from v0.1 to v1.2 and formalizes the contracts that govern data exchange between nodes.
 
+- 知乎文章：["DORA 1.x：面向具身智能的契约约束数据流中间件"](https://zhuanlan.zhihu.com/p/2118314709459924979)
+
 论文从 v0.1 到 v1.2 的源代码演进出发，分析 DORA 1.x 数据流架构及节点间契约的形式语义。
 
 [English PDF](2027doc/DORA_1x_EN_v7.pdf) · [中文 PDF](2027doc/DORA_1x_ZH_v7.pdf)
@@ -172,6 +174,8 @@ The paper traces DORA’s source code from v0.1 to v1.2 and formalizes the contr
 [Paper · preprint.org](https://www.preprints.org/manuscript/202612.2500)
 
 The study examines mapping, localization and short forward and reverse maneuvers for an Ackermann-steered vehicle under steering limits and pose noise.
+
+- 知乎文章：["DORA-NAV 中的建图、定位与短路径段跟踪"](https://zhuanlan.zhihu.com/p/2118320083395146277)
 
 论文研究阿克曼转向车辆的建图、定位与双向短段跟踪，关注转向限制和位姿噪声对导航的影响。
 
@@ -187,6 +191,8 @@ The study examines mapping, localization and short forward and reverse maneuvers
 
 The workbench links observations to actions in time, defines actuation limits and checks whether a recorded learning episode is complete.
 
+- 知乎文章：["DoRobot Studio"](https://zhuanlan.zhihu.com/p/2118325793604621705)
+
 论文将时序、动作执行边界和回合完整性纳入同一机器人学习工作台，讨论如何记录可供训练使用的观测与动作。
 
 [English PDF](2027doc/DoRobot_Studio_EN_v6.pdf) · [中文 PDF](2027doc/DoRobot_Studio_ZH_v6.pdf)
@@ -201,6 +207,8 @@ The workbench links observations to actions in time, defines actuation limits an
 
 Octos examines how an agent runtime orders events, manages a finite context budget and states the conditions under which its guarantees hold.
 
+- 知乎文章：["Octos 智能体运行时"](https://zhuanlan.zhihu.com/p/2118461039125729295)
+
 论文讨论 Octos 如何按顺序记录智能体运行事件、分配有限的上下文空间，并说明运行时提供的各项保证在什么条件下成立。
 
 [English PDF](2027doc/Octos_Revision_EN.pdf) · [中文 PDF](2027doc/Octos_Revision_ZH.pdf)
@@ -214,6 +222,8 @@ Octos examines how an agent runtime orders events, manages a finite context budg
 [Paper · Research Square](https://www.researchsquare.com/article/rs-12228726/v1)
 
 AISLE Studio connects a language instruction to the resulting robot trial so reviewers can compare the requested task with the recorded actions.
+
+- 知乎文章：["AISLE Studio"](https://zhuanlan.zhihu.com/p/2118994032491763305)
 
 论文研究如何将自然语言指令与机器人试验记录关联起来，让复核者能够对照任务要求，检查机器人实际执行的动作。
 
