@@ -73,6 +73,8 @@
 
 ### 1.1 · 🔍 Survey. 3D Gaussian Splatting for Robotic Real-to-Sim: Methods, Evaluation, and Challenges
 
+📄 [English PDF](2027doc/3DGS_Real2Sim_English_Survey_Enhanced.pdf) · [中文 PDF](2027doc/3DGS_Real2Sim_中文_综述质量提升稿.pdf)
+
 <p align="center"><a href="2027doc/3DGS_Real2Sim_English_Survey_Enhanced.pdf"><img src="assets/reports/visuals/2027-1.1-scene.jpg" width="620" alt="机器人用多台相机重建飞机模型" /></a></p>
 
 [Paper · EngrXiv ](https://engrxiv.org/preprint/view/9111/version/11652)
@@ -80,8 +82,6 @@
 The survey compares how 3DGS methods represent appearance, contact geometry and dynamics, and asks what evidence each evaluation supports.
 
 综述梳理高斯外观、接触几何与动力学的耦合方式，区分重建质量、动作预测与策略迁移各自需要的评测证据。
-
-📄 [English PDF](2027doc/3DGS_Real2Sim_English_Survey_Enhanced.pdf) · [中文 PDF](2027doc/3DGS_Real2Sim_中文_综述质量提升稿.pdf)
 
 <a id="work-1-2"></a>
 
@@ -99,6 +99,8 @@ Nexus computes motion, meshes provide collision geometry, and Gaussian splats re
 
 ### 1.3 · 🤖 Research Paper. A Robotic Simulation Sandbox for Long-Horizon Manipulation: Gated Memory, Skill Evolution, and a Multiphysics Data Loop
 
+📄 [English PDF](2027doc/Robotic_Simulation_Sandbox_Academic_Revision_EN%20revised.pdf) · [中文 PDF](2027doc/机器人仿真沙箱_学术修订版_CH-%20revised.pdf)
+
 <p align="center"><a href="2027doc/Robotic_Simulation_Sandbox_Academic_Revision_EN%20revised.pdf"><img src="assets/reports/visuals/2027-1.3-scene.jpg" width="620" alt="夹爪将金属销对准插孔" /></a></p>
 
 [Paper · Research Square](https://www.researchsquare.com/article/rs-12112703/v1)
@@ -106,8 +108,6 @@ Nexus computes motion, meshes provide collision geometry, and Gaussian splats re
 The proposed sandbox separates three decisions: when execution ends, when to record progress and when to release a revised skill.
 
 论文提出数据与技能两条闭环，通过门控记忆区分动作结束与进度验收，并用独立确认集评估候选技能。
-
-📄 [English PDF](2027doc/Robotic_Simulation_Sandbox_Academic_Revision_EN%20revised.pdf) · [中文 PDF](2027doc/机器人仿真沙箱_学术修订版_CH-%20revised.pdf)
 
 <a id="work-1-4"></a>
 
@@ -153,6 +153,8 @@ How can a researcher trace a robot’s actions back to the instruction it receiv
 
 ### 2.1 · Research Paper. “DORA 1.x: Contract-Bounded Dataflow Middleware for Embodied AI：Architecture, Formal Semantics, and Source-Verified Evolution from v0.1 to v1.2”
 
+[English PDF](2027doc/DORA_1x_EN_v7.pdf) · [中文 PDF](2027doc/DORA_1x_ZH_v7.pdf)
+
 <p align="center"><a href="2027doc/DORA_1x_Architecture_Formal_Semantics_EN_v6_final.pdf"><img src="assets/reports/visuals/2027-2.1-scene.jpg" width="620" alt="数据从传感器流向处理器和夹爪" /></a></p>
 
 [Paper · preprint.org](https://www.preprints.org/manuscript/202612.2805)
@@ -163,11 +165,11 @@ The paper traces DORA’s source code from v0.1 to v1.2 and formalizes the contr
 
 论文从 v0.1 到 v1.2 的源代码演进出发，分析 DORA 1.x 数据流架构及节点间契约的形式语义。
 
-[English PDF](2027doc/DORA_1x_EN_v7.pdf) · [中文 PDF](2027doc/DORA_1x_ZH_v7.pdf)
-
 <a id="work-2-2"></a>
 
 ### 2.2 · Research Paper. “Mapping, Localization and Short-Segment Tracking in DORA-NAV：Bidirectional Ackermann Navigation on a Dataflow Runtime Under Steering Limits and Pose Noise”
+
+[English PDF](2027doc/DORA_NAV_EN_v4.pdf) · [中文 PDF](2027doc/DORA_NAV_ZH_v4.pdf)
 
 <p align="center"><a href="2027doc/DORA_NAV_EN_v4.pdf"><img src="assets/reports/visuals/2027-2.2-scene.jpg" width="620" alt="小车沿弯曲路线绕过路锥" /></a></p>
 
@@ -179,11 +181,11 @@ The study examines mapping, localization and short forward and reverse maneuvers
 
 论文研究阿克曼转向车辆的建图、定位与双向短段跟踪，关注转向限制和位姿噪声对导航的影响。
 
-[English PDF](2027doc/DORA_NAV_EN_v4.pdf) · [中文 PDF](2027doc/DORA_NAV_ZH_v4.pdf)
-
 <a id="work-2-3"></a>
 
 ### 2.3 · Research Paper. “DoRobot Studio：Formalizing Temporal Semantics, Actuation Envelopes, and Episode Integrity in a Dataflow Robot-Learning Workbench”
+
+[English PDF](2027doc/DoRobot_Studio_EN_v6.pdf) · [中文 PDF](2027doc/DoRobot_Studio_ZH_v6.pdf)
 
 <p align="center"><a href="2027doc/DoRobot_Studio_EN_v6.pdf"><img src="assets/reports/visuals/2027-2.3-scene.jpg" width="620" alt="摄像机记录机械臂堆叠积木的过程" /></a></p>
 
@@ -195,11 +197,11 @@ The workbench links observations to actions in time, defines actuation limits an
 
 论文将时序、动作执行边界和回合完整性纳入同一机器人学习工作台，讨论如何记录可供训练使用的观测与动作。
 
-[English PDF](2027doc/DoRobot_Studio_EN_v6.pdf) · [中文 PDF](2027doc/DoRobot_Studio_ZH_v6.pdf)
-
 <a id="work-2-4"></a>
 
 ### 2.4 · Research Paper. “Octos as an Agent Runtime: Ordered Traces, Context Budgets, and Conditional Guarantees”
+
+[English PDF](2027doc/Octos_Revision_EN.pdf) · [中文 PDF](2027doc/Octos_Revision_ZH.pdf)
 
 <p align="center"><a href="2027doc/Octos_Revision_EN.pdf"><img src="assets/reports/visuals/2027-2.4-scene.jpg" width="620" alt="机械章鱼将有序的记忆块放入有限的槽位" /></a></p>
 
@@ -211,11 +213,11 @@ Octos examines how an agent runtime orders events, manages a finite context budg
 
 论文讨论 Octos 如何按顺序记录智能体运行事件、分配有限的上下文空间，并说明运行时提供的各项保证在什么条件下成立。
 
-[English PDF](2027doc/Octos_Revision_EN.pdf) · [中文 PDF](2027doc/Octos_Revision_ZH.pdf)
-
 <a id="work-2-5"></a>
 
 ### 2.5 · Research Paper. “AISLE Studio From Language Instructions to Auditable Robot Trials”
+
+[English PDF](2027doc/AISLE_Studio_EN_v2.pdf) · [中文 PDF](2027doc/AISLE_Studio_ZH_v2.pdf)
 
 <p align="center"><a href="2027doc/AISLE_Studio_EN_v2.pdf"><img src="assets/reports/visuals/2027-2.5-scene.jpg" width="620" alt="研究员发出指令，摄像机记录机器人放置杯子的过程" /></a></p>
 
@@ -226,8 +228,6 @@ AISLE Studio connects a language instruction to the resulting robot trial so rev
 - 知乎文章：["AISLE Studio"](https://zhuanlan.zhihu.com/p/2118994032491763305)
 
 论文研究如何将自然语言指令与机器人试验记录关联起来，让复核者能够对照任务要求，检查机器人实际执行的动作。
-
-[English PDF](2027doc/AISLE_Studio_EN_v2.pdf) · [中文 PDF](2027doc/AISLE_Studio_ZH_v2.pdf)
 
 ## Milestone 3 · To be continued ...
 
