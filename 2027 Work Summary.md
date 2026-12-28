@@ -229,7 +229,13 @@ AISLE Studio connects a language instruction to the resulting robot trial so rev
 
 论文研究如何将自然语言指令与机器人试验记录关联起来，让复核者能够对照任务要求，检查机器人实际执行的动作。
 
-## Milestone 3 · To be continued ...
+## Milestone 3 · Provisional
+
+### 3.1· Robot-Use Agents in Physical Environments： A review of action interfaces, embodied harnesses, and recursive self-improvement
+
+[English PDF](2027doc/RUA_Review_EN_final.pdf) · [中文 PDF](2027doc/RUA_Review_ZH_final.pdf)
+
+......
 
 ## Milestone 4 · To be continued ...
 
