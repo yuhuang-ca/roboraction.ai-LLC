@@ -235,6 +235,8 @@ AISLE Studio connects a language instruction to the resulting robot trial so rev
 
 [English PDF](2027doc/RUA_Review_EN_final.pdf) · [中文 PDF](2027doc/RUA_Review_ZH_final.pdf)
 
+[Paper · preprint.org](https://www.preprints.org/manuscript/202612.3244)
+
 ......
 
 ## Milestone 4 · To be continued ...
