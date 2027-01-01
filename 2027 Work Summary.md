@@ -109,6 +109,8 @@ Nexus computes motion, meshes provide collision geometry, and Gaussian splats re
 
 The proposed sandbox separates three decisions: when execution ends, when to record progress and when to release a revised skill.
 
+- 知乎文章：["面向长时程操作的机器人仿真沙箱：门控记忆、技能演化与多物理场数据闭环"](https://zhuanlan.zhihu.com/p/2122425000468681414)
+
 论文提出数据与技能两条闭环，通过门控记忆区分动作结束与进度验收，并用独立确认集评估候选技能。
 
 <a id="work-1-4"></a>
