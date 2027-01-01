@@ -241,6 +241,8 @@ AISLE Studio connects a language instruction to the resulting robot trial so rev
 
 [Paper · preprint.org](https://www.preprints.org/manuscript/202612.3244)
 
+- 知乎文章：["机器人-使用智能体（RUA）研究综述:从语言规划到实时控制与递归自我改进"](https://zhuanlan.zhihu.com/p/2122442796183376271)
+
 ......
 
 ## Milestone 4 · To be continued ...
