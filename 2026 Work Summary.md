@@ -486,7 +486,6 @@ To be published in 2027
 
 ### 4.5 · Theory Research of Embodied AI with Harness and RSI: Mathematical Foundations 
 
-
 <p align="center"><a href="2026doc/Remember_Complete_Improve_paper.pdf"><img src="assets/reports/visuals/2026-4.5.jpg" width="640" alt="Remember, Complete, Improve — 概念插画 / Concept illustration" /></a></p>
 
 <sub>概念插画 / Concept illustration</sub>
@@ -497,6 +496,8 @@ To be published in 2027
 - [Chinese version](2026doc/Embodied_Intelligence_Theoretical_Paper_CN_Intuitive_Figures.pdf)
 - [Slide PPT in Chinese](2026doc/Embodied_Intelligence_Paper_18min_Intuitive_CN.pdf)
 - [Slide PPT in English](2026doc/Embodied_Intelligence_Paper_18min_Intuitive_EN.pdf)
+
+- 知乎文章：["可靠长程具身智能体：记忆、物理准入、执行契约与递归改进"](https://zhuanlan.zhihu.com/p/2122469421490901529)
 
 ---
 
