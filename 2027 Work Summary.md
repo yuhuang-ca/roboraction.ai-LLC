@@ -81,6 +81,8 @@
 
 The survey compares how 3DGS methods represent appearance, contact geometry and dynamics, and asks what evidence each evaluation supports.
 
+- 知乎文章：["面向机器人 Real-to-Sim 的 3D Gaussian Splatting：方法、评测与挑战"](https://zhuanlan.zhihu.com/p/2122421329823651499)
+
 综述梳理高斯外观、接触几何与动力学的耦合方式，区分重建质量、动作预测与策略迁移各自需要的评测证据。
 
 <a id="work-1-2"></a>
